@@ -7,7 +7,7 @@
     "category": "official",
     "emoji": "📄",
     "tagline": "Built-in: loads AGENTS.md files as project instructions, the way CLAUDE.md is loaded",
-    "stars": 149354,
+    "stars": 158393,
     "license": null
   },
   {
@@ -18,7 +18,7 @@
     "category": "official",
     "emoji": "🔍",
     "tagline": "The built-in /diff pane as a mod: uncommitted changes beside the transcript, kept live",
-    "stars": 149354,
+    "stars": 158393,
     "license": null
   },
   {
@@ -29,7 +29,7 @@
     "category": "official",
     "emoji": "🏗️",
     "tagline": "/modernize: assess a legacy codebase, map it, mine its rules, then upgrade it with proof",
-    "stars": 37369,
+    "stars": 49344,
     "license": "Apache-2.0"
   },
   {
@@ -40,7 +40,7 @@
     "category": "official",
     "emoji": "⏭️",
     "tagline": "Suggests three next prompts above the input after each turn; press 1, 2 or 3 to draft one",
-    "stars": 4465,
+    "stars": 4991,
     "license": "Apache-2.0",
     "marketplace": {
       "name": "next-steps",
@@ -60,7 +60,7 @@
     "category": "official",
     "emoji": "💥",
     "tagline": "Holds risky shell commands and shows what they'd change, with Proceed and Cancel buttons",
-    "stars": 97,
+    "stars": 1569,
     "license": "Apache-2.0",
     "marketplace": {
       "name": "blast-radius",
@@ -80,7 +80,7 @@
     "category": "official",
     "emoji": "🎞️",
     "tagline": "Step through the file edits Claude made last turn, one diff at a time, in a pane",
-    "stars": 97,
+    "stars": 1569,
     "license": "Apache-2.0",
     "marketplace": {
       "name": "replay-theater",
@@ -100,7 +100,7 @@
     "category": "official",
     "emoji": "🌦️",
     "tagline": "A weather forecast for your context window above the prompt, with a chart of recent turns",
-    "stars": 97,
+    "stars": 1569,
     "license": "Apache-2.0",
     "marketplace": {
       "name": "token-weather",
@@ -113,6 +113,17 @@
     }
   },
   {
+    "name": "merge-gate",
+    "url": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/merge-gate",
+    "author": "hamzafer",
+    "authorUrl": "https://github.com/hamzafer",
+    "category": "safety",
+    "emoji": "🚪",
+    "tagline": "Holds `gh pr merge` until CI is green and a Codex review has run on the PR",
+    "stars": 539,
+    "license": "MIT"
+  },
+  {
     "name": "secrets-veil",
     "url": "https://github.com/yonatangross/orchestkit/tree/main/mods/secrets-veil",
     "author": "yonatangross",
@@ -120,7 +131,7 @@
     "category": "safety",
     "emoji": "🫥",
     "tagline": "Masks API keys and high-entropy tokens in tool results before the model reads them",
-    "stars": 286,
+    "stars": 317,
     "license": "MIT",
     "marketplace": {
       "name": "secrets-veil",
@@ -140,18 +151,7 @@
     "category": "safety",
     "emoji": "🪪",
     "tagline": "Strips personal data before the model sees it and restores it on writes (local service)",
-    "stars": 244,
-    "license": "MIT"
-  },
-  {
-    "name": "merge-gate",
-    "url": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/merge-gate",
-    "author": "hamzafer",
-    "authorUrl": "https://github.com/hamzafer",
-    "category": "safety",
-    "emoji": "🚪",
-    "tagline": "Holds `gh pr merge` until CI is green and a Codex review has run on the PR",
-    "stars": 60,
+    "stars": 262,
     "license": "MIT"
   },
   {
@@ -162,7 +162,7 @@
     "category": "safety",
     "emoji": "🚦",
     "tagline": "Asks before Claude edits a file another open chat changed in the last 30 minutes",
-    "stars": 7,
+    "stars": 195,
     "license": "MIT",
     "marketplace": {
       "name": "collision-guard",
@@ -175,14 +175,14 @@
     }
   },
   {
-    "name": "dep-sentinel",
-    "url": "https://github.com/KilimcininKorOglu/claude-code-mods/tree/main/plugins/dep-sentinel",
-    "author": "KilimcininKorOglu",
-    "authorUrl": "https://github.com/KilimcininKorOglu",
+    "name": "launch-codes",
+    "url": "https://github.com/OneWave-AI/claude-code-mods/tree/main/launch-codes",
+    "author": "OneWave-AI",
+    "authorUrl": "https://github.com/OneWave-AI",
     "category": "safety",
-    "emoji": "📦",
-    "tagline": "Checks every package Claude installs against its registry and OSV; stops fakes and vulns",
-    "stars": 5,
+    "emoji": "🚀",
+    "tagline": "Dangerous commands need launch codes: a red-alert pane, a siren, an arm code, then LAUNCH",
+    "stars": 37,
     "license": "MIT"
   },
   {
@@ -193,7 +193,7 @@
     "category": "safety",
     "emoji": "🧱",
     "tagline": "Clickable safety rules: block rm -rf, force-push, secret files, sudo; lock to the project",
-    "stars": 2,
+    "stars": 14,
     "license": "MIT",
     "marketplace": {
       "name": "guardrails",
@@ -206,15 +206,46 @@
     }
   },
   {
-    "name": "launch-codes",
-    "url": "https://github.com/OneWave-AI/claude-code-mods/tree/main/launch-codes",
-    "author": "OneWave-AI",
-    "authorUrl": "https://github.com/OneWave-AI",
+    "name": "dep-sentinel",
+    "url": "https://github.com/KilimcininKorOglu/claude-code-mods/tree/main/plugins/dep-sentinel",
+    "author": "KilimcininKorOglu",
+    "authorUrl": "https://github.com/KilimcininKorOglu",
     "category": "safety",
-    "emoji": "🚀",
-    "tagline": "Dangerous commands need launch codes: a red-alert pane, a siren, an arm code, then LAUNCH",
-    "stars": 2,
+    "emoji": "📦",
+    "tagline": "Checks every package Claude installs against its registry and OSV; stops fakes and vulns",
+    "stars": 13,
     "license": "MIT"
+  },
+  {
+    "name": "safe-delete",
+    "url": "https://github.com/charlie947/mod-maker/tree/main/plugins/safe-delete",
+    "author": "charlie947",
+    "authorUrl": "https://github.com/charlie947",
+    "category": "safety",
+    "emoji": "🗑️",
+    "tagline": "rm, find -delete and git clean move files to a Bin instead, with /undo-delete",
+    "stars": 7,
+    "license": null
+  },
+  {
+    "name": "redact",
+    "url": "https://github.com/karanb192/claude-code-redact/tree/main/plugins/redact",
+    "author": "karanb192",
+    "authorUrl": "https://github.com/karanb192",
+    "category": "safety",
+    "emoji": "🖍️",
+    "tagline": "Redacts secrets and PII from every stored row; real values return only inside file writes",
+    "stars": 5,
+    "license": "MIT",
+    "marketplace": {
+      "name": "redact",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/karanb192/claude-code-redact.git",
+        "path": "plugins/redact",
+        "sha": "66e80ae112323f0511a7b49c4524984cc1965a2f"
+      }
+    }
   },
   {
     "name": "path-guard",
@@ -228,37 +259,6 @@
     "license": "MIT"
   },
   {
-    "name": "redact",
-    "url": "https://github.com/karanb192/claude-code-redact/tree/main/plugins/redact",
-    "author": "karanb192",
-    "authorUrl": "https://github.com/karanb192",
-    "category": "safety",
-    "emoji": "🖍️",
-    "tagline": "Redacts secrets and PII from every stored row; real values return only inside file writes",
-    "stars": 1,
-    "license": "MIT",
-    "marketplace": {
-      "name": "redact",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/karanb192/claude-code-redact.git",
-        "path": "plugins/redact",
-        "sha": "66e80ae112323f0511a7b49c4524984cc1965a2f"
-      }
-    }
-  },
-  {
-    "name": "safe-delete",
-    "url": "https://github.com/charlie947/mod-maker/tree/main/plugins/safe-delete",
-    "author": "charlie947",
-    "authorUrl": "https://github.com/charlie947",
-    "category": "safety",
-    "emoji": "🗑️",
-    "tagline": "rm, find -delete and git clean move files to a Bin instead, with /undo-delete",
-    "stars": 1,
-    "license": null
-  },
-  {
     "name": "headroom-snip",
     "url": "https://github.com/headroomlabs-ai/headroom/tree/main/plugins/headroom-snip",
     "author": "headroomlabs-ai",
@@ -266,7 +266,7 @@
     "category": "cost",
     "emoji": "✂️",
     "tagline": "See how many tokens the Headroom proxy cut from each request, animated above the prompt",
-    "stars": 79882,
+    "stars": 81659,
     "license": "Apache-2.0",
     "marketplace": {
       "name": "headroom-snip",
@@ -286,19 +286,8 @@
     "category": "cost",
     "emoji": "🪙",
     "tagline": "Finds the ghost tokens eating your context window, with a usage band above the prompt",
-    "stars": 2483,
+    "stars": 3275,
     "license": "NOASSERTION"
-  },
-  {
-    "name": "winnow",
-    "url": "https://github.com/GhalebDweikat/winnow",
-    "author": "GhalebDweikat",
-    "authorUrl": "https://github.com/GhalebDweikat",
-    "category": "cost",
-    "emoji": "🌾",
-    "tagline": "A small model trims irrelevant parts of large tool results before they enter context",
-    "stars": 101,
-    "license": "MIT"
   },
   {
     "name": "usage-meter",
@@ -308,7 +297,7 @@
     "category": "cost",
     "emoji": "📊",
     "tagline": "Your plan's 5-hour and 7-day limits as small bars above the prompt, with reset countdowns",
-    "stars": 60,
+    "stars": 539,
     "license": "MIT",
     "marketplace": {
       "name": "usage-meter",
@@ -328,8 +317,77 @@
     "category": "cost",
     "emoji": "♨️",
     "tagline": "Keeps the 1-hour prompt cache warm on breaks and stops one costly cold send to warn you",
-    "stars": 40,
+    "stars": 496,
     "license": "MIT"
+  },
+  {
+    "name": "automode",
+    "url": "https://github.com/mralexivy/AutoMode",
+    "author": "mralexivy",
+    "authorUrl": "https://github.com/mralexivy",
+    "category": "cost",
+    "emoji": "🎚️",
+    "tagline": "Picks model and effort per prompt, adds a review for risky diffs, and guards long sessions",
+    "stars": 273,
+    "license": "MIT",
+    "marketplace": {
+      "name": "automode",
+      "source": {
+        "source": "github",
+        "repo": "mralexivy/AutoMode",
+        "sha": "abf0bbf6e2b13e36167632435df1ca925840b45e"
+      }
+    }
+  },
+  {
+    "name": "winnow",
+    "url": "https://github.com/GhalebDweikat/winnow",
+    "author": "GhalebDweikat",
+    "authorUrl": "https://github.com/GhalebDweikat",
+    "category": "cost",
+    "emoji": "🌾",
+    "tagline": "A small model trims irrelevant parts of large tool results before they enter context",
+    "stars": 117,
+    "license": "MIT"
+  },
+  {
+    "name": "agent-usage-guard",
+    "url": "https://github.com/rbartoli/agent-usage-guard",
+    "author": "rbartoli",
+    "authorUrl": "https://github.com/rbartoli",
+    "category": "cost",
+    "emoji": "🛡️",
+    "tagline": "Holds subagent fan-out, heavy-context prompts and retry loops before they burn your limits",
+    "stars": 103,
+    "license": "MIT",
+    "marketplace": {
+      "name": "agent-usage-guard",
+      "source": {
+        "source": "github",
+        "repo": "rbartoli/agent-usage-guard",
+        "sha": "02594c2620be9eb60c32e2f77d9d512d9f61b205"
+      }
+    }
+  },
+  {
+    "name": "burn-meter",
+    "url": "https://github.com/OneWave-AI/claude-code-mods/tree/main/burn-meter",
+    "author": "OneWave-AI",
+    "authorUrl": "https://github.com/OneWave-AI",
+    "category": "cost",
+    "emoji": "🔥",
+    "tagline": "A live cost odometer above the prompt, with a burning fuse and threshold alerts",
+    "stars": 37,
+    "license": "MIT",
+    "marketplace": {
+      "name": "burn-meter",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/OneWave-AI/claude-code-mods.git",
+        "path": "burn-meter",
+        "sha": "e6da26ca36a88eec3be25605d30fa20f2c1c0cec"
+      }
+    }
   },
   {
     "name": "idle-compact",
@@ -352,79 +410,6 @@
     }
   },
   {
-    "name": "bash-diet",
-    "url": "https://github.com/KilimcininKorOglu/claude-code-mods/tree/main/plugins/bash-diet",
-    "author": "KilimcininKorOglu",
-    "authorUrl": "https://github.com/KilimcininKorOglu",
-    "category": "cost",
-    "emoji": "🥗",
-    "tagline": "Shrinks Bash output from git, tests, linters and installs before Claude reads it",
-    "stars": 5,
-    "license": "MIT"
-  },
-  {
-    "name": "cache-timer",
-    "url": "https://github.com/arasovic/claude-code-mods/tree/main/cache-timer",
-    "author": "arasovic",
-    "authorUrl": "https://github.com/arasovic",
-    "category": "cost",
-    "emoji": "⏳",
-    "tagline": "Counts down until the prompt cache expires, so you can reply before a costly re-cache",
-    "stars": 4,
-    "license": "MIT"
-  },
-  {
-    "name": "cockpit",
-    "url": "https://github.com/drkokorev/cockpit-for-claude/tree/main/plugins/cockpit",
-    "author": "drkokorev",
-    "authorUrl": "https://github.com/drkokorev",
-    "category": "cost",
-    "emoji": "🛩️",
-    "tagline": "Live context, limits, cost, subagents, tool errors and diffs, plus a risky-command guard",
-    "stars": 3,
-    "license": "MIT",
-    "marketplace": {
-      "name": "cockpit",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/drkokorev/cockpit-for-claude.git",
-        "path": "plugins/cockpit",
-        "sha": "8960ed87ed3b39d7236aaa17a1e1d26c7d154461"
-      }
-    }
-  },
-  {
-    "name": "burn-meter",
-    "url": "https://github.com/OneWave-AI/claude-code-mods/tree/main/burn-meter",
-    "author": "OneWave-AI",
-    "authorUrl": "https://github.com/OneWave-AI",
-    "category": "cost",
-    "emoji": "🔥",
-    "tagline": "A live cost odometer above the prompt, with a burning fuse and threshold alerts",
-    "stars": 2,
-    "license": "MIT",
-    "marketplace": {
-      "name": "burn-meter",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/OneWave-AI/claude-code-mods.git",
-        "path": "burn-meter",
-        "sha": "e6da26ca36a88eec3be25605d30fa20f2c1c0cec"
-      }
-    }
-  },
-  {
-    "name": "wavy-usage",
-    "url": "https://github.com/BatuhanCakmakk/wavy-usage",
-    "author": "BatuhanCakmakk",
-    "authorUrl": "https://github.com/BatuhanCakmakk",
-    "category": "cost",
-    "emoji": "🌊",
-    "tagline": "Liquid-filled rings for your 5h and 7d limits, context and cache lifetime above the prompt",
-    "stars": 2,
-    "license": "MIT"
-  },
-  {
     "name": "reread-guard",
     "url": "https://github.com/VedantAndhale/claude-pro-kit/tree/main/plugins/reread-guard",
     "author": "VedantAndhale",
@@ -432,7 +417,7 @@
     "category": "cost",
     "emoji": "♻️",
     "tagline": "Skips Claude's repeat reads of files that haven't changed since it last read them",
-    "stars": 1,
+    "stars": 16,
     "license": "MIT",
     "marketplace": {
       "name": "reread-guard",
@@ -445,6 +430,59 @@
     }
   },
   {
+    "name": "bash-diet",
+    "url": "https://github.com/KilimcininKorOglu/claude-code-mods/tree/main/plugins/bash-diet",
+    "author": "KilimcininKorOglu",
+    "authorUrl": "https://github.com/KilimcininKorOglu",
+    "category": "cost",
+    "emoji": "🥗",
+    "tagline": "Shrinks Bash output from git, tests, linters and installs before Claude reads it",
+    "stars": 13,
+    "license": "MIT"
+  },
+  {
+    "name": "cockpit",
+    "url": "https://github.com/hy4hy/cockpit-for-claude/tree/main/plugins/cockpit",
+    "author": "hy4hy",
+    "authorUrl": "https://github.com/hy4hy",
+    "category": "cost",
+    "emoji": "🛩️",
+    "tagline": "Live context, limits, cost, subagents, tool errors and diffs, plus a risky-command guard",
+    "stars": 12,
+    "license": "MIT",
+    "marketplace": {
+      "name": "cockpit",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/hy4hy/cockpit-for-claude.git",
+        "path": "plugins/cockpit",
+        "sha": "8960ed87ed3b39d7236aaa17a1e1d26c7d154461"
+      }
+    }
+  },
+  {
+    "name": "cache-timer",
+    "url": "https://github.com/arasovic/claude-code-mods/tree/main/cache-timer",
+    "author": "arasovic",
+    "authorUrl": "https://github.com/arasovic",
+    "category": "cost",
+    "emoji": "⏳",
+    "tagline": "Counts down until the prompt cache expires, so you can reply before a costly re-cache",
+    "stars": 9,
+    "license": "MIT"
+  },
+  {
+    "name": "wavy-usage",
+    "url": "https://github.com/BatuhanCakmakk/wavy-usage",
+    "author": "BatuhanCakmakk",
+    "authorUrl": "https://github.com/BatuhanCakmakk",
+    "category": "cost",
+    "emoji": "🌊",
+    "tagline": "Liquid-filled rings for your 5h and 7d limits, context and cache lifetime above the prompt",
+    "stars": 5,
+    "license": "MIT"
+  },
+  {
     "name": "mixture-of-models",
     "url": "https://github.com/alinaqi/mixture-of-models-claude-mod",
     "author": "alinaqi",
@@ -452,7 +490,7 @@
     "category": "cost",
     "emoji": "🔀",
     "tagline": "Scores each prompt for blast radius; cheap turns go to GLM/Kimi, risky ones stay on Claude",
-    "stars": 0,
+    "stars": 4,
     "license": "MIT",
     "marketplace": {
       "name": "mixture-of-models",
@@ -471,7 +509,7 @@
     "category": "awareness",
     "emoji": "📱",
     "tagline": "/mobile-mirror: a live, clickable phone or emulator screen in a pane, plus automation",
-    "stars": 8631,
+    "stars": 11165,
     "license": "Apache-2.0"
   },
   {
@@ -482,46 +520,8 @@
     "category": "awareness",
     "emoji": "🌐",
     "tagline": "A real browser in a pane that Claude can drive: preview sites and HTML in the terminal",
-    "stars": 3630,
+    "stars": 5247,
     "license": "MIT"
-  },
-  {
-    "name": "flightdeck",
-    "url": "https://github.com/scasella/claude-flightdeck",
-    "author": "scasella",
-    "authorUrl": "https://github.com/scasella",
-    "category": "awareness",
-    "emoji": "✈️",
-    "tagline": "A live pane of context, cost, every permission check, and your subagents as cards or lanes",
-    "stars": 316,
-    "license": "MIT",
-    "marketplace": {
-      "name": "flightdeck",
-      "source": {
-        "source": "github",
-        "repo": "scasella/claude-flightdeck",
-        "sha": "bf433171558f63a2fef46e8b92560968b2033e4f"
-      }
-    }
-  },
-  {
-    "name": "image-view",
-    "url": "https://github.com/jarrodwatts/claude-image-view",
-    "author": "jarrodwatts",
-    "authorUrl": "https://github.com/jarrodwatts",
-    "category": "awareness",
-    "emoji": "🖼️",
-    "tagline": "Thumbnails of the images you paste, above the prompt, instead of bare [Image #1] tags",
-    "stars": 119,
-    "license": "MIT",
-    "marketplace": {
-      "name": "image-view",
-      "source": {
-        "source": "github",
-        "repo": "jarrodwatts/claude-image-view",
-        "sha": "b3c412bb6d167cafade79148e95f9114ee1aad7c"
-      }
-    }
   },
   {
     "name": "agent-radar",
@@ -531,7 +531,7 @@
     "category": "awareness",
     "emoji": "🕵️",
     "tagline": "One live line per running subagent above the prompt: time, tool count, what it's doing",
-    "stars": 60,
+    "stars": 539,
     "license": "MIT",
     "marketplace": {
       "name": "agent-radar",
@@ -551,7 +551,7 @@
     "category": "awareness",
     "emoji": "📘",
     "tagline": "Markdown files Claude edits, rendered like GitHub in a pane, before and after side by side",
-    "stars": 60,
+    "stars": 539,
     "license": "MIT"
   },
   {
@@ -562,7 +562,7 @@
     "category": "awareness",
     "emoji": "🛰️",
     "tagline": "/mission: a live map of the main agent, subagents and tool calls, plus the files touched",
-    "stars": 60,
+    "stars": 539,
     "license": "MIT"
   },
   {
@@ -573,8 +573,46 @@
     "category": "awareness",
     "emoji": "🌳",
     "tagline": "An IDE-style file tree pane that lights up where Claude is reading and editing",
-    "stars": 30,
+    "stars": 533,
     "license": "MIT"
+  },
+  {
+    "name": "flightdeck",
+    "url": "https://github.com/scasella/claude-flightdeck",
+    "author": "scasella",
+    "authorUrl": "https://github.com/scasella",
+    "category": "awareness",
+    "emoji": "✈️",
+    "tagline": "A live pane of context, cost, every permission check, and your subagents as cards or lanes",
+    "stars": 392,
+    "license": "MIT",
+    "marketplace": {
+      "name": "flightdeck",
+      "source": {
+        "source": "github",
+        "repo": "scasella/claude-flightdeck",
+        "sha": "bf433171558f63a2fef46e8b92560968b2033e4f"
+      }
+    }
+  },
+  {
+    "name": "image-view",
+    "url": "https://github.com/jarrodwatts/claude-image-view",
+    "author": "jarrodwatts",
+    "authorUrl": "https://github.com/jarrodwatts",
+    "category": "awareness",
+    "emoji": "🖼️",
+    "tagline": "Thumbnails of the images you paste, above the prompt, instead of bare [Image #1] tags",
+    "stars": 305,
+    "license": "MIT",
+    "marketplace": {
+      "name": "image-view",
+      "source": {
+        "source": "github",
+        "repo": "jarrodwatts/claude-image-view",
+        "sha": "b3c412bb6d167cafade79148e95f9114ee1aad7c"
+      }
+    }
   },
   {
     "name": "prompt-rail",
@@ -584,18 +622,7 @@
     "category": "awareness",
     "emoji": "🛤️",
     "tagline": "A rail of your session's prompts beside the transcript; hover to read one, click to jump",
-    "stars": 19,
-    "license": "MIT"
-  },
-  {
-    "name": "ccprogress",
-    "url": "https://github.com/amigoer/ccprogress/tree/main/plugins/ccprogress",
-    "author": "amigoer",
-    "authorUrl": "https://github.com/amigoer",
-    "category": "awareness",
-    "emoji": "📶",
-    "tagline": "A live progress bar of Claude's current task above the spinner, from its todo list",
-    "stars": 14,
+    "stars": 83,
     "license": "MIT"
   },
   {
@@ -606,18 +633,7 @@
     "category": "awareness",
     "emoji": "🎛️",
     "tagline": "A control room above the prompt: background agents and shells, disk space and context",
-    "stars": 7,
-    "license": "MIT"
-  },
-  {
-    "name": "hud",
-    "url": "https://github.com/hoobnn/hoobnn-agent-mods/tree/main/claude-code/hud",
-    "author": "hoobnn",
-    "authorUrl": "https://github.com/hoobnn",
-    "category": "awareness",
-    "emoji": "🧭",
-    "tagline": "claude-hud as a mod: model, git, context, usage, tools, agents and todos above the prompt",
-    "stars": 2,
+    "stars": 23,
     "license": "MIT"
   },
   {
@@ -628,7 +644,7 @@
     "category": "awareness",
     "emoji": "👀",
     "tagline": "A box above the prompt that says what Claude is doing now, and expands to what it did",
-    "stars": 2,
+    "stars": 15,
     "license": "MIT",
     "marketplace": {
       "name": "whats-agent-doing",
@@ -640,6 +656,17 @@
     }
   },
   {
+    "name": "hud",
+    "url": "https://github.com/hoobnn/hoobnn-agent-mods/tree/main/claude-code/hud",
+    "author": "hoobnn",
+    "authorUrl": "https://github.com/hoobnn",
+    "category": "awareness",
+    "emoji": "🧭",
+    "tagline": "claude-hud as a mod: model, git, context, usage, tools, agents and todos above the prompt",
+    "stars": 9,
+    "license": "MIT"
+  },
+  {
     "name": "pull-request-pane",
     "url": "https://github.com/meganemura/pull-request-pane/tree/main/plugin",
     "author": "meganemura",
@@ -647,7 +674,7 @@
     "category": "awareness",
     "emoji": "🔀",
     "tagline": "Your session's PRs and issues in a pane, with live checks and inline comments for Claude",
-    "stars": 1,
+    "stars": 2,
     "license": "MIT"
   },
   {
@@ -658,7 +685,7 @@
     "category": "productivity",
     "emoji": "🗒️",
     "tagline": "Mark up Claude's plans and diffs in a review UI and send your annotations back",
-    "stars": 9132,
+    "stars": 16784,
     "license": "Apache-2.0"
   },
   {
@@ -669,7 +696,7 @@
     "category": "productivity",
     "emoji": "🧠",
     "tagline": "Obsidian-vault memory for Claude whose session context survives compaction",
-    "stars": 4891,
+    "stars": 5585,
     "license": "MIT"
   },
   {
@@ -680,7 +707,7 @@
     "category": "productivity",
     "emoji": "🔬",
     "tagline": "Structural diffs of any git range in a pane; select lines to hand to Claude (needs diffr)",
-    "stars": 3547,
+    "stars": 3594,
     "license": "MIT",
     "marketplace": {
       "name": "diffr",
@@ -700,7 +727,7 @@
     "category": "productivity",
     "emoji": "🪞",
     "tagline": "Spots corrections in your prompts and saves them to CLAUDE.md with one press",
-    "stars": 1702,
+    "stars": 2018,
     "license": "MIT"
   },
   {
@@ -711,7 +738,7 @@
     "category": "productivity",
     "emoji": "💬",
     "tagline": "Comment on the conversation, your diff or a file in a pane; Claude replies in threads",
-    "stars": 1169,
+    "stars": 1386,
     "license": "MIT"
   },
   {
@@ -722,7 +749,7 @@
     "category": "productivity",
     "emoji": "👥",
     "tagline": "Ask Gemini, GPT, Grok and other models the same question; answers stream into a pane",
-    "stars": 826,
+    "stars": 975,
     "license": "MIT"
   },
   {
@@ -733,7 +760,7 @@
     "category": "productivity",
     "emoji": "✅",
     "tagline": "Today's Apple Reminders above the prompt in your lists' colors, via RemCTL",
-    "stars": 587,
+    "stars": 703,
     "license": "MIT"
   },
   {
@@ -744,7 +771,7 @@
     "category": "productivity",
     "emoji": "🌈",
     "tagline": "Replies in color: themed tables, highlighted code, mermaid charts and one-click copy",
-    "stars": 451,
+    "stars": 550,
     "license": "MIT",
     "marketplace": {
       "name": "prismantis",
@@ -757,17 +784,6 @@
     }
   },
   {
-    "name": "hal-grammar-check",
-    "url": "https://github.com/vinta/hal-9000/tree/main/plugins/hal-grammar-check",
-    "author": "vinta",
-    "authorUrl": "https://github.com/vinta",
-    "category": "productivity",
-    "emoji": "🔴",
-    "tagline": "Grammar-checks your prompt as you type with a local Ollama model, shown above the prompt",
-    "stars": 138,
-    "license": "MIT"
-  },
-  {
     "name": "where-am-i",
     "url": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/where-am-i",
     "author": "hamzafer",
@@ -775,7 +791,7 @@
     "category": "productivity",
     "emoji": "📍",
     "tagline": "A live recap above the prompt: the goal, what Claude is doing, what waits on you, next",
-    "stars": 60,
+    "stars": 539,
     "license": "MIT",
     "marketplace": {
       "name": "where-am-i",
@@ -788,6 +804,37 @@
     }
   },
   {
+    "name": "hal-grammar-check",
+    "url": "https://github.com/vinta/hal-9000/tree/main/plugins/hal-grammar-check",
+    "author": "vinta",
+    "authorUrl": "https://github.com/vinta",
+    "category": "productivity",
+    "emoji": "🔴",
+    "tagline": "Grammar-checks your prompt as you type, above the prompt, with Haiku or a local Ollama",
+    "stars": 144,
+    "license": "MIT"
+  },
+  {
+    "name": "hal-session-auto-rename",
+    "url": "https://github.com/vinta/hal-9000/tree/main/plugins/hal-session-auto-rename",
+    "author": "vinta",
+    "authorUrl": "https://github.com/vinta",
+    "category": "productivity",
+    "emoji": "🏷️",
+    "tagline": "Sessions name themselves via Haiku or Ollama, and get renamed as the conversation moves on",
+    "stars": 144,
+    "license": "MIT",
+    "marketplace": {
+      "name": "hal-session-auto-rename",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vinta/hal-9000.git",
+        "path": "plugins/hal-session-auto-rename",
+        "sha": "37be6ef553c9c7a09e4e3153bfbfc764dd2fa3c8"
+      }
+    }
+  },
+  {
     "name": "think-first",
     "url": "https://github.com/petekp/claude-code-setup/tree/main/mods/think-first",
     "author": "petekp",
@@ -795,8 +842,28 @@
     "category": "productivity",
     "emoji": "🔮",
     "tagline": "Asks what you expect before a long task, then shows how your prediction held up",
-    "stars": 47,
+    "stars": 50,
     "license": "MIT"
+  },
+  {
+    "name": "readable-layout",
+    "url": "https://github.com/GarvitNangru/claude-code-mods/tree/main/mods/readable-layout",
+    "author": "GarvitNangru",
+    "authorUrl": "https://github.com/GarvitNangru",
+    "category": "productivity",
+    "emoji": "📖",
+    "tagline": "Your messages and Claude's answers in labeled boxes, so the transcript reads like a chat",
+    "stars": 34,
+    "license": "MIT",
+    "marketplace": {
+      "name": "readable-layout",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/GarvitNangru/claude-code-mods.git",
+        "path": "mods/readable-layout",
+        "sha": "f58af1a43847aeadf2302023dad3adce1ab38bc2"
+      }
+    }
   },
   {
     "name": "run-command",
@@ -806,7 +873,7 @@
     "category": "productivity",
     "emoji": "▶️",
     "tagline": "Click or press a digit to put a reply's `! command` suggestion into your prompt",
-    "stars": 17,
+    "stars": 18,
     "license": "MIT",
     "marketplace": {
       "name": "run-command",
@@ -819,6 +886,17 @@
     }
   },
   {
+    "name": "fanyi",
+    "url": "https://github.com/JrCx7scC/claude-code-fanyi",
+    "author": "JrCx7scC",
+    "authorUrl": "https://github.com/JrCx7scC",
+    "category": "productivity",
+    "emoji": "🌍",
+    "tagline": "Write to Claude in your own language; each reply gets a streamed translation underneath",
+    "stars": 17,
+    "license": "MIT"
+  },
+  {
     "name": "prompt-deck",
     "url": "https://github.com/KilimcininKorOglu/claude-code-mods/tree/main/plugins/prompt-deck",
     "author": "KilimcininKorOglu",
@@ -826,7 +904,7 @@
     "category": "productivity",
     "emoji": "🃏",
     "tagline": "Learns the short prompts you send often and keeps them a digit away above the prompt",
-    "stars": 5,
+    "stars": 13,
     "license": "MIT"
   },
   {
@@ -837,18 +915,7 @@
     "category": "productivity",
     "emoji": "☑️",
     "tagline": "Your repo's TODOs and FIXMEs above the prompt, newest first, dated with git blame",
-    "stars": 4,
-    "license": "MIT"
-  },
-  {
-    "name": "fanyi",
-    "url": "https://github.com/JrCx7scC/claude-code-fanyi",
-    "author": "JrCx7scC",
-    "authorUrl": "https://github.com/JrCx7scC",
-    "category": "productivity",
-    "emoji": "🌍",
-    "tagline": "Write to Claude in your own language; each reply gets a streamed translation underneath",
-    "stars": 3,
+    "stars": 6,
     "license": "MIT"
   },
   {
@@ -879,7 +946,7 @@
     "category": "notifications",
     "emoji": "🎐",
     "tagline": "Pleasant sounds when a long turn ends or a permission prompt waits, in four themes",
-    "stars": 1941,
+    "stars": 2104,
     "license": "MIT",
     "marketplace": {
       "name": "cuelume",
@@ -892,6 +959,17 @@
     }
   },
   {
+    "name": "notify",
+    "url": "https://github.com/mishgoldenberg/claude-mods/tree/main/plugins/notify",
+    "author": "mishgoldenberg",
+    "authorUrl": "https://github.com/mishgoldenberg",
+    "category": "notifications",
+    "emoji": "📬",
+    "tagline": "A notification inbox pane plus native OS alerts for long turns, subagents and approvals",
+    "stars": 14,
+    "license": "MIT"
+  },
+  {
     "name": "desk-notify",
     "url": "https://github.com/KilimcininKorOglu/claude-code-mods/tree/main/plugins/desk-notify",
     "author": "KilimcininKorOglu",
@@ -899,7 +977,7 @@
     "category": "notifications",
     "emoji": "🖥️",
     "tagline": "Desktop notifications when a question or a plan waits for you, or a turn ends or fails",
-    "stars": 5,
+    "stars": 13,
     "license": "MIT"
   },
   {
@@ -914,17 +992,6 @@
     "license": "MIT"
   },
   {
-    "name": "notify",
-    "url": "https://github.com/mishgoldenberg/claude-mods/tree/main/plugins/notify",
-    "author": "mishgoldenberg",
-    "authorUrl": "https://github.com/mishgoldenberg",
-    "category": "notifications",
-    "emoji": "📬",
-    "tagline": "A notification inbox pane plus native OS alerts for long turns, subagents and approvals",
-    "stars": 2,
-    "license": "MIT"
-  },
-  {
     "name": "red-alert",
     "url": "https://github.com/dukechain2333/red-alert/tree/main/plugin",
     "author": "dukechain2333",
@@ -936,28 +1003,6 @@
     "license": "MIT"
   },
   {
-    "name": "mindful-claude",
-    "url": "https://github.com/halluton/Mindful-Claude",
-    "author": "halluton",
-    "authorUrl": "https://github.com/halluton",
-    "category": "fun",
-    "emoji": "🧘",
-    "tagline": "Guided breathing exercises above the prompt while Claude works; gone when it answers",
-    "stars": 92,
-    "license": "MIT"
-  },
-  {
-    "name": "intermission",
-    "url": "https://github.com/jarrodwatts/intermission",
-    "author": "jarrodwatts",
-    "authorUrl": "https://github.com/jarrodwatts",
-    "category": "fun",
-    "emoji": "🔫",
-    "tagline": "Doom deathmatch in a pane while Claude works; you're handed back the moment it's done",
-    "stars": 88,
-    "license": "MIT"
-  },
-  {
     "name": "snake",
     "url": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/snake",
     "author": "hamzafer",
@@ -965,7 +1010,7 @@
     "category": "fun",
     "emoji": "🐍",
     "tagline": "Snake in a pane while Claude works, paused the moment it's done",
-    "stars": 60,
+    "stars": 539,
     "license": "MIT",
     "marketplace": {
       "name": "snake",
@@ -978,6 +1023,39 @@
     }
   },
   {
+    "name": "skins",
+    "url": "https://github.com/hellosverre/claude-skins",
+    "author": "hellosverre",
+    "authorUrl": "https://github.com/hellosverre",
+    "category": "fun",
+    "emoji": "🎨",
+    "tagline": "Themes for the transcript: tool rows, reply gutters and spinner words, swapped live",
+    "stars": 361,
+    "license": "MIT"
+  },
+  {
+    "name": "intermission",
+    "url": "https://github.com/jarrodwatts/intermission",
+    "author": "jarrodwatts",
+    "authorUrl": "https://github.com/jarrodwatts",
+    "category": "fun",
+    "emoji": "🔫",
+    "tagline": "Doom deathmatch in a pane while Claude works; you're handed back the moment it's done",
+    "stars": 137,
+    "license": "MIT"
+  },
+  {
+    "name": "mindful-claude",
+    "url": "https://github.com/halluton/Mindful-Claude",
+    "author": "halluton",
+    "authorUrl": "https://github.com/halluton",
+    "category": "fun",
+    "emoji": "🧘",
+    "tagline": "Guided breathing exercises above the prompt while Claude works; gone when it answers",
+    "stars": 112,
+    "license": "MIT"
+  },
+  {
     "name": "cc-arcade",
     "url": "https://github.com/sezaakgun/cc-arcade",
     "author": "sezaakgun",
@@ -985,7 +1063,7 @@
     "category": "fun",
     "emoji": "🕹️",
     "tagline": "Snake, Tetris, 2048, Minesweeper, Pong and more above the prompt, plus a pet that grows",
-    "stars": 40,
+    "stars": 47,
     "license": "MIT",
     "marketplace": {
       "name": "cc-arcade",
@@ -1004,80 +1082,28 @@
     "category": "fun",
     "emoji": "📺",
     "tagline": "Animated cartoons of what Claude is doing under the spinner (uses extra model calls)",
-    "stars": 22,
+    "stars": 39,
     "license": "MIT"
   },
   {
-    "name": "usage-pet",
-    "url": "https://github.com/manson341349-beep/claude-desktop-mods/tree/main/plugins/usage-pet",
-    "author": "manson341349-beep",
-    "authorUrl": "https://github.com/manson341349-beep",
+    "name": "claudinho",
+    "url": "https://github.com/arturogarrido/claudinho/tree/main/packages/plugin",
+    "author": "arturogarrido",
+    "authorUrl": "https://github.com/arturogarrido",
     "category": "fun",
-    "emoji": "🐾",
-    "tagline": "Desktop app: Clawd the pixel pet levels up beside rings for context, limits and cache time",
-    "stars": 6,
+    "emoji": "⚽",
+    "tagline": "Your team's live score or next kickoff above the prompt, a toast per goal (needs its CLI)",
+    "stars": 38,
     "license": "MIT",
     "marketplace": {
-      "name": "usage-pet",
+      "name": "claudinho",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/manson341349-beep/claude-desktop-mods.git",
-        "path": "plugins/usage-pet",
-        "sha": "b72f8ad5e624024538e8663d529c3f5db2d71b00"
+        "url": "https://github.com/arturogarrido/claudinho.git",
+        "path": "packages/plugin",
+        "sha": "dfe08ccce1295390955bdff78c6c1a39ed790288"
       }
     }
-  },
-  {
-    "name": "idle-art",
-    "url": "https://github.com/KilimcininKorOglu/claude-code-mods/tree/main/plugins/idle-art",
-    "author": "KilimcininKorOglu",
-    "authorUrl": "https://github.com/KilimcininKorOglu",
-    "category": "fun",
-    "emoji": "🎆",
-    "tagline": "Matrix rain, fire, an aquarium or your own GIF as ASCII art above the prompt",
-    "stars": 5,
-    "license": "MIT"
-  },
-  {
-    "name": "cat-spinner",
-    "url": "https://github.com/swicken/cat-spinner",
-    "author": "swicken",
-    "authorUrl": "https://github.com/swicken",
-    "category": "fun",
-    "emoji": "🐈",
-    "tagline": "A pixel-art cat walks above the spinner, plays with yarn and sits to think with Claude",
-    "stars": 3,
-    "license": "MIT",
-    "marketplace": {
-      "name": "cat-spinner",
-      "source": {
-        "source": "github",
-        "repo": "swicken/cat-spinner",
-        "sha": "90e644a8b18c04add10d4bcb963743e000ed8925"
-      }
-    }
-  },
-  {
-    "name": "clauisc",
-    "url": "https://github.com/mireabot/Clauisc/tree/main/plugins/clauisc",
-    "author": "mireabot",
-    "authorUrl": "https://github.com/mireabot",
-    "category": "fun",
-    "emoji": "🎵",
-    "tagline": "Apple Music now playing above the prompt: pixel album art and a bopping Claude plush",
-    "stars": 3,
-    "license": "MIT"
-  },
-  {
-    "name": "pets",
-    "url": "https://github.com/uppinote20/claude-pets",
-    "author": "uppinote20",
-    "authorUrl": "https://github.com/uppinote20",
-    "category": "fun",
-    "emoji": "🐾",
-    "tagline": "A pixel pet in a pane that wanders, reacts to your session and grows as you work",
-    "stars": 3,
-    "license": "MIT"
   },
   {
     "name": "boss-fight",
@@ -1087,7 +1113,7 @@
     "category": "fun",
     "emoji": "👾",
     "tagline": "Failing tests spawn a pixel boss; every fix lands a hit, and zero failures is a KO",
-    "stars": 2,
+    "stars": 37,
     "license": "MIT",
     "marketplace": {
       "name": "boss-fight",
@@ -1100,13 +1126,127 @@
     }
   },
   {
-    "name": "skins",
-    "url": "https://github.com/hellosverre/claude-skins",
-    "author": "hellosverre",
-    "authorUrl": "https://github.com/hellosverre",
+    "name": "idle-art",
+    "url": "https://github.com/KilimcininKorOglu/claude-code-mods/tree/main/plugins/idle-art",
+    "author": "KilimcininKorOglu",
+    "authorUrl": "https://github.com/KilimcininKorOglu",
     "category": "fun",
-    "emoji": "🎨",
-    "tagline": "Themes for the transcript: tool rows, reply gutters and spinner words, swapped live",
+    "emoji": "🎆",
+    "tagline": "Matrix rain, fire, an aquarium or your own GIF as ASCII art above the prompt",
+    "stars": 13,
+    "license": "MIT"
+  },
+  {
+    "name": "pets",
+    "url": "https://github.com/uppinote20/claude-pets",
+    "author": "uppinote20",
+    "authorUrl": "https://github.com/uppinote20",
+    "category": "fun",
+    "emoji": "🐾",
+    "tagline": "A pixel pet in a pane that wanders, reacts to your session and grows as you work",
+    "stars": 8,
+    "license": "MIT"
+  },
+  {
+    "name": "usage-pet",
+    "url": "https://github.com/manson341349-beep/claude-desktop-mods/tree/main/plugins/usage-pet",
+    "author": "manson341349-beep",
+    "authorUrl": "https://github.com/manson341349-beep",
+    "category": "fun",
+    "emoji": "🐾",
+    "tagline": "Desktop app: Clawd the pixel pet levels up beside rings for context, limits and cache time",
+    "stars": 7,
+    "license": "MIT",
+    "marketplace": {
+      "name": "usage-pet",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/manson341349-beep/claude-desktop-mods.git",
+        "path": "plugins/usage-pet",
+        "sha": "b72f8ad5e624024538e8663d529c3f5db2d71b00"
+      }
+    }
+  },
+  {
+    "name": "minefield",
+    "url": "https://github.com/reporails/arcade/tree/main/minefield",
+    "author": "reporails",
+    "authorUrl": "https://github.com/reporails",
+    "category": "fun",
+    "emoji": "💣",
+    "tagline": "Minesweeper in a pane while Claude works, with a best time and a face that watches Claude",
+    "stars": 7,
+    "license": "MIT",
+    "marketplace": {
+      "name": "minefield",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/reporails/arcade.git",
+        "path": "minefield",
+        "sha": "e42e16382e157b057c23bd1b775d1ca22388fb3d"
+      }
+    }
+  },
+  {
+    "name": "clauisc",
+    "url": "https://github.com/mireabot/Clauisc/tree/main/plugins/clauisc",
+    "author": "mireabot",
+    "authorUrl": "https://github.com/mireabot",
+    "category": "fun",
+    "emoji": "🎵",
+    "tagline": "Apple Music now playing above the prompt: pixel album art and a bopping Claude plush",
+    "stars": 5,
+    "license": "MIT"
+  },
+  {
+    "name": "claude-code-widgets",
+    "url": "https://github.com/oMaN-Rod/claude-code-widgets/tree/main/plugins",
+    "author": "oMaN-Rod",
+    "authorUrl": "https://github.com/oMaN-Rod",
+    "category": "fun",
+    "emoji": "🧩",
+    "tagline": "60 widgets for one shared pane: Tetris, Game of Life, pomodoro, checks, usage and more",
+    "stars": 5,
+    "license": "MIT"
+  },
+  {
+    "name": "dopa-mode",
+    "url": "https://github.com/charimsma/dopa-mode/tree/main/plugin",
+    "author": "charimsma",
+    "authorUrl": "https://github.com/charimsma",
+    "category": "fun",
+    "emoji": "🎇",
+    "tagline": "Fireworks for finished turns, commits and green tests, plus context and limit meters",
+    "stars": 5,
+    "license": "MIT"
+  },
+  {
+    "name": "cat-spinner",
+    "url": "https://github.com/swicken/cat-spinner",
+    "author": "swicken",
+    "authorUrl": "https://github.com/swicken",
+    "category": "fun",
+    "emoji": "🐈",
+    "tagline": "A pixel-art cat walks above the spinner, plays with yarn and sits to think with Claude",
+    "stars": 4,
+    "license": "MIT",
+    "marketplace": {
+      "name": "cat-spinner",
+      "source": {
+        "source": "github",
+        "repo": "swicken/cat-spinner",
+        "sha": "90e644a8b18c04add10d4bcb963743e000ed8925"
+      }
+    }
+  },
+  {
+    "name": "terminal-gym",
+    "url": "https://github.com/DrumAndCode/terminal-gym",
+    "author": "DrumAndCode",
+    "authorUrl": "https://github.com/DrumAndCode",
+    "category": "fun",
+    "emoji": "💪",
+    "tagline": "A daily bodyweight rep goal: log sets with /fit, get nudged on long turns, keep a streak",
     "stars": 2,
     "license": "MIT"
   },
@@ -1120,59 +1260,6 @@
     "tagline": "The retired /buddy companion is back as a mod, with new sprites and Haiku-written lines",
     "stars": 1,
     "license": "Apache-2.0"
-  },
-  {
-    "name": "claude-code-widgets",
-    "url": "https://github.com/oMaN-Rod/claude-code-widgets/tree/main/plugins",
-    "author": "oMaN-Rod",
-    "authorUrl": "https://github.com/oMaN-Rod",
-    "category": "fun",
-    "emoji": "🧩",
-    "tagline": "60 widgets for one shared pane: Tetris, Game of Life, pomodoro, checks, usage and more",
-    "stars": 1,
-    "license": "MIT"
-  },
-  {
-    "name": "dopa-mode",
-    "url": "https://github.com/charimsma/dopa-mode/tree/main/plugin",
-    "author": "charimsma",
-    "authorUrl": "https://github.com/charimsma",
-    "category": "fun",
-    "emoji": "🎇",
-    "tagline": "Fireworks for finished turns, commits and green tests, plus context and limit meters",
-    "stars": 1,
-    "license": "MIT"
-  },
-  {
-    "name": "minefield",
-    "url": "https://github.com/reporails/arcade/tree/main/minefield",
-    "author": "reporails",
-    "authorUrl": "https://github.com/reporails",
-    "category": "fun",
-    "emoji": "💣",
-    "tagline": "Minesweeper in a pane while Claude works, with a best time and a face that watches Claude",
-    "stars": 1,
-    "license": "MIT",
-    "marketplace": {
-      "name": "minefield",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/reporails/arcade.git",
-        "path": "minefield",
-        "sha": "e42e16382e157b057c23bd1b775d1ca22388fb3d"
-      }
-    }
-  },
-  {
-    "name": "terminal-gym",
-    "url": "https://github.com/DrumAndCode/terminal-gym",
-    "author": "DrumAndCode",
-    "authorUrl": "https://github.com/DrumAndCode",
-    "category": "fun",
-    "emoji": "💪",
-    "tagline": "A daily bodyweight rep goal: log sets with /fit, get nudged on long turns, keep a streak",
-    "stars": 1,
-    "license": "MIT"
   },
   {
     "name": "tool-snake",

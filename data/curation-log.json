@@ -172,5 +172,131 @@
     "decision": "rejected",
     "reason": "Part of the ruflo agent framework and only useful inside it; not a general Claude Code mod. Code not reviewed.",
     "date": "2026-11-17"
+  },
+  {
+    "url": "https://github.com/amigoer/ccprogress/tree/main/plugins/ccprogress",
+    "decision": "rejected",
+    "reason": "Removed from the list: the author archived the repo after Claude Desktop shipped task progress natively (2026-10-15).",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/mralexivy/AutoMode",
+    "decision": "accepted",
+    "reason": "Submitted in #6 (and PR #9). Re-reviewed b20350c..abf0bbf: comment and doc changes only, and the README now states 2–4 Haiku judge calls per prompt, the pipefail prefix, the guardian's on-by-default actions and mid-chat model switching with how to pin it. 496/496 tests on 2.1.337. Pinned at abf0bbf, not main (a436c8e), which adds a session-long 15 s timer, an idle Haiku learning pass and cheaper-start experiments by default.",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/GarvitNangru/claude-code-mods/tree/main/mods/readable-layout",
+    "decision": "accepted",
+    "reason": "Read both modules at f58af1a: draws only (no network, files, processes, timers or prompt changes), and leaves tool rows, permission prompts and other surfaces to Claude Code. 15/15 tests on 2.1.337. It replaces the turn-end line outright, so 'Waiting for background agents' text is lost.",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/vinta/hal-9000/tree/main/plugins/hal-session-auto-rename",
+    "decision": "accepted",
+    "reason": "Read register.ts at 37be6ef: one 30-token Haiku call on the first turn and every 5th (or opt-in local Ollama), sending the title plus the first 1.5K and last 2K characters of conversation text, as the README says; never renames a session you named; writes only a store entry. validate --strict and 26/26 tests pass on 2.1.337.",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/rbartoli/agent-usage-guard",
+    "decision": "accepted",
+    "reason": "Read register.ts and core/ at 02594c2: no network, processes or model calls; counts and an opt-out 90-day journal of rule hits live in the mod store. Asks in Claude Code's own dialog for most rules, refuses only past 95%, nested agents, repeated identical failures or a declined question, and /agent-guard allow lifts any of it. 134/135 tests on 2.1.337; the one failure is a timezone-dependent clock assertion.",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/humanlayer/humanlayer/tree/main/apps/riptide-claude-code-plugin",
+    "decision": "rejected",
+    "reason": "Not installable yet: the README's humanlayer/humanlayer-claude marketplace isn't public, and this source folder needs the monorepo's workspace packages; built from source it reaches no HumanLayer cloud. Well disclosed (after sign-in it mirrors every session's transcript and diff, and the web app can prompt and approve tools). Worth another look when the marketplace ships.",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/aannoo/hcom/tree/main/src/claude_mod",
+    "decision": "rejected",
+    "reason": "Plumbing, not something to install: `hcom claude` side-loads its own embedded copy and sets the HCOM_* variables it needs, so a listed copy does nothing. Safe (no network or files).",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/yvgude/lean-ctx/tree/main/integrations/claude-code-mod",
+    "decision": "rejected",
+    "reason": "No network, but every interactive session, with lean-ctx or without, opens a branded sidebar, runs a 15 s refresh that spawns `lean-ctx prompt-segment`, and runs `lean-ctx value` every 5 minutes while idle, contrary to the README's 'stays inert'; `lean-ctx setup` already installs it.",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/YeonwooSung/my-claude-code-mods/tree/main/context-inspector",
+    "decision": "rejected",
+    "reason": "The code is clean (observe-only, writes only on /context-export), but the repo shows strong signs of inorganic stars (about 31% vanished in purge-like drops while other repos lost none) and READMEs written at automated reviewers.",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/YeonwooSung/my-claude-code-mods/tree/main/pin-memo",
+    "decision": "rejected",
+    "reason": "Safe and quiet, but the band and every /pin reply are hard-coded Korean, which the English README doesn't mention, and pins vanish in a new session or after /clear.",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/tobihagemann/turbo/tree/main/claude/skills/context-level",
+    "decision": "rejected",
+    "reason": "The listed path no longer holds a mod (only a SKILL.md); the tool now ships inside the whole Turbo plugin, which injects its rules into every session and runs a 15 s repaint timer.",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/kunchenguid/firstmate/tree/main/.claude/mods/firstmate-calm",
+    "decision": "rejected",
+    "reason": "Part of the Firstmate harness: it keys its config three folders above itself, does nothing unless CLAUDE_CODE_ENABLE_FUNCTION_HOOKS=1, and once on runs 220 ms and 3 s timers all session; /calm hides every tool row.",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/PerpetualSoftware/pad/tree/main/plugin",
+    "decision": "rejected",
+    "reason": "A polished pane, but shell hooks report busy/idle to the Pad server on every prompt and turn end, a pad-looking command starts a 1 s poll for the rest of the session, and a repo's committed .pad.toml can choose the server whose lines are submitted as prompts.",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/PostHog/coherence/tree/main/mods/coherence",
+    "decision": "rejected",
+    "reason": "Coherence's opt-in per-project fast path; installed from a list, every project without Coherence gets a toast, a context note claiming Coherence is configured, a permanent band, an always-loaded tool and a 3 s timer.",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/SkillPanel/maister/tree/master/plugins/maister",
+    "decision": "rejected",
+    "reason": "Only a display layer for Maister's workflow framework, drawing nothing outside a Maister run; the plugin also injects ~600 tokens of MUST rules into every session and blocks destructive Bash for all subagents.",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/InsaneArts/atlas/tree/main/agents/atlas",
+    "decision": "rejected",
+    "reason": "Well disclosed, but it keeps `atlas watch` polling in every session, respawns it every 3 s forever when Atlas is missing, and adds a check-it-in-the-helper instruction to every session. Worth another look if the watch starts only when Atlas is ready.",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/kunchenguid/compact-adviser/tree/main/packages/claude-mod",
+    "decision": "rejected",
+    "reason": "A no-op unless Claude Code is launched with CLAUDE_CODE_ENABLE_FUNCTION_HOOKS=1, and its only judge is a paid third-party API that receives up to 32 KB of recent conversation on nearly every turn past 40k tokens; a saved key sits in plaintext settings.",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/Yrzhe/claude-skills/tree/main/plugins/reply-view",
+    "decision": "rejected",
+    "reason": "Argv is safe, but a 200 ms draft poll and a 100 ms preview loop run all session, in Ghostty or kitty it downloads media URLs from Claude's reply unclicked, and Open passes any existing file to open/xdg-open under the link's own label.",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/alexknowshtml/claude-auto-handoff",
+    "decision": "rejected",
+    "reason": "Useful and tested, but by default every session launches a detached node server on the Tailscale IP that outlives Claude Code and serves session briefs to the tailnet without auth, even with AUTO_HANDOFF_DISABLE, contrary to the README.",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/arturogarrido/claudinho/tree/main/packages/plugin",
+    "decision": "accepted",
+    "reason": "Read every module at dfe08cc: no network, file writes or model calls of its own; runs only the user-installed claudinho CLI (fixed argv, no shell), which reads ESPN's public API with no key. Polls that CLI every 5 minutes off-match (15 s around live games, every minute when nothing is known) and, switchably, puts live scores beside prompts during a match; all disclosed. 1201/1201 tests on 2.1.337.",
+    "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/zycck/claude-mods/tree/main/plugins/plan-progress",
+    "decision": "rejected",
+    "reason": "Polished and safe (its only network call is a disclosed GitHub releases check), but it pushes Claude to keep its bars without saying so in the README: default-on system-prompt rules, the 4th edit of a turn refused until a bar exists, and a turn sent back once when a bar is left open; it also runs a 1 s timer all session.",
+    "date": "2026-12-07"
   }
 ]

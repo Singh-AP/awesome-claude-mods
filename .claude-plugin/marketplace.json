@@ -585,36 +585,34 @@
       "homepage": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/usage-meter"
     },
     {
-      "name": "idle-compact",
+      "name": "automode",
       "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/takahirom/takahirom-claude-code-marketplace.git",
-        "path": "plugins/idle-compact",
-        "sha": "a8d452ebc0e95613237e162ce4ccba268cc9da70"
+        "source": "github",
+        "repo": "mralexivy/AutoMode",
+        "sha": "abf0bbf6e2b13e36167632435df1ca925840b45e"
       },
-      "description": "Compacts once after 50 idle minutes, while the 1-hour prompt cache is still warm",
+      "description": "Picks model and effort per prompt, adds a review for risky diffs, and guards long sessions",
       "category": "cost",
       "author": {
-        "name": "takahirom",
-        "url": "https://github.com/takahirom"
+        "name": "mralexivy",
+        "url": "https://github.com/mralexivy"
       },
-      "homepage": "https://github.com/takahirom/takahirom-claude-code-marketplace/tree/main/plugins/idle-compact"
+      "homepage": "https://github.com/mralexivy/AutoMode"
     },
     {
-      "name": "cockpit",
+      "name": "agent-usage-guard",
       "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/drkokorev/cockpit-for-claude.git",
-        "path": "plugins/cockpit",
-        "sha": "8960ed87ed3b39d7236aaa17a1e1d26c7d154461"
+        "source": "github",
+        "repo": "rbartoli/agent-usage-guard",
+        "sha": "02594c2620be9eb60c32e2f77d9d512d9f61b205"
       },
-      "description": "Live context, limits, cost, subagents, tool errors and diffs, plus a risky-command guard",
+      "description": "Holds subagent fan-out, heavy-context prompts and retry loops before they burn your limits",
       "category": "cost",
       "author": {
-        "name": "drkokorev",
-        "url": "https://github.com/drkokorev"
+        "name": "rbartoli",
+        "url": "https://github.com/rbartoli"
       },
-      "homepage": "https://github.com/drkokorev/cockpit-for-claude/tree/main/plugins/cockpit"
+      "homepage": "https://github.com/rbartoli/agent-usage-guard"
     },
     {
       "name": "burn-meter",
@@ -633,6 +631,22 @@
       "homepage": "https://github.com/OneWave-AI/claude-code-mods/tree/main/burn-meter"
     },
     {
+      "name": "idle-compact",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/takahirom/takahirom-claude-code-marketplace.git",
+        "path": "plugins/idle-compact",
+        "sha": "a8d452ebc0e95613237e162ce4ccba268cc9da70"
+      },
+      "description": "Compacts once after 50 idle minutes, while the 1-hour prompt cache is still warm",
+      "category": "cost",
+      "author": {
+        "name": "takahirom",
+        "url": "https://github.com/takahirom"
+      },
+      "homepage": "https://github.com/takahirom/takahirom-claude-code-marketplace/tree/main/plugins/idle-compact"
+    },
+    {
       "name": "reread-guard",
       "source": {
         "source": "git-subdir",
@@ -649,6 +663,22 @@
       "homepage": "https://github.com/VedantAndhale/claude-pro-kit/tree/main/plugins/reread-guard"
     },
     {
+      "name": "cockpit",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/hy4hy/cockpit-for-claude.git",
+        "path": "plugins/cockpit",
+        "sha": "8960ed87ed3b39d7236aaa17a1e1d26c7d154461"
+      },
+      "description": "Live context, limits, cost, subagents, tool errors and diffs, plus a risky-command guard",
+      "category": "cost",
+      "author": {
+        "name": "hy4hy",
+        "url": "https://github.com/hy4hy"
+      },
+      "homepage": "https://github.com/hy4hy/cockpit-for-claude/tree/main/plugins/cockpit"
+    },
+    {
       "name": "mixture-of-models",
       "source": {
         "source": "github",
@@ -662,6 +692,22 @@
         "url": "https://github.com/alinaqi"
       },
       "homepage": "https://github.com/alinaqi/mixture-of-models-claude-mod"
+    },
+    {
+      "name": "agent-radar",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/hamzafer/claude-code-mods.git",
+        "path": "mods/agent-radar",
+        "sha": "fc5130427799f69852055add193161080bd054d6"
+      },
+      "description": "One live line per running subagent above the prompt: time, tool count, what it's doing",
+      "category": "awareness",
+      "author": {
+        "name": "hamzafer",
+        "url": "https://github.com/hamzafer"
+      },
+      "homepage": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/agent-radar"
     },
     {
       "name": "flightdeck",
@@ -692,22 +738,6 @@
         "url": "https://github.com/jarrodwatts"
       },
       "homepage": "https://github.com/jarrodwatts/claude-image-view"
-    },
-    {
-      "name": "agent-radar",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/hamzafer/claude-code-mods.git",
-        "path": "mods/agent-radar",
-        "sha": "fc5130427799f69852055add193161080bd054d6"
-      },
-      "description": "One live line per running subagent above the prompt: time, tool count, what it's doing",
-      "category": "awareness",
-      "author": {
-        "name": "hamzafer",
-        "url": "https://github.com/hamzafer"
-      },
-      "homepage": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/agent-radar"
     },
     {
       "name": "whats-agent-doing",
@@ -771,6 +801,38 @@
         "url": "https://github.com/hamzafer"
       },
       "homepage": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/where-am-i"
+    },
+    {
+      "name": "hal-session-auto-rename",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/vinta/hal-9000.git",
+        "path": "plugins/hal-session-auto-rename",
+        "sha": "37be6ef553c9c7a09e4e3153bfbfc764dd2fa3c8"
+      },
+      "description": "Sessions name themselves via Haiku or Ollama, and get renamed as the conversation moves on",
+      "category": "productivity",
+      "author": {
+        "name": "vinta",
+        "url": "https://github.com/vinta"
+      },
+      "homepage": "https://github.com/vinta/hal-9000/tree/main/plugins/hal-session-auto-rename"
+    },
+    {
+      "name": "readable-layout",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/GarvitNangru/claude-code-mods.git",
+        "path": "mods/readable-layout",
+        "sha": "f58af1a43847aeadf2302023dad3adce1ab38bc2"
+      },
+      "description": "Your messages and Claude's answers in labeled boxes, so the transcript reads like a chat",
+      "category": "productivity",
+      "author": {
+        "name": "GarvitNangru",
+        "url": "https://github.com/GarvitNangru"
+      },
+      "homepage": "https://github.com/GarvitNangru/claude-code-mods/tree/main/mods/readable-layout"
     },
     {
       "name": "run-command",
@@ -852,35 +914,20 @@
       "homepage": "https://github.com/sezaakgun/cc-arcade"
     },
     {
-      "name": "usage-pet",
+      "name": "claudinho",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/manson341349-beep/claude-desktop-mods.git",
-        "path": "plugins/usage-pet",
-        "sha": "b72f8ad5e624024538e8663d529c3f5db2d71b00"
+        "url": "https://github.com/arturogarrido/claudinho.git",
+        "path": "packages/plugin",
+        "sha": "dfe08ccce1295390955bdff78c6c1a39ed790288"
       },
-      "description": "Desktop app: Clawd the pixel pet levels up beside rings for context, limits and cache time",
+      "description": "Your team's live score or next kickoff above the prompt, a toast per goal (needs its CLI)",
       "category": "fun",
       "author": {
-        "name": "manson341349-beep",
-        "url": "https://github.com/manson341349-beep"
+        "name": "arturogarrido",
+        "url": "https://github.com/arturogarrido"
       },
-      "homepage": "https://github.com/manson341349-beep/claude-desktop-mods/tree/main/plugins/usage-pet"
-    },
-    {
-      "name": "cat-spinner",
-      "source": {
-        "source": "github",
-        "repo": "swicken/cat-spinner",
-        "sha": "90e644a8b18c04add10d4bcb963743e000ed8925"
-      },
-      "description": "A pixel-art cat walks above the spinner, plays with yarn and sits to think with Claude",
-      "category": "fun",
-      "author": {
-        "name": "swicken",
-        "url": "https://github.com/swicken"
-      },
-      "homepage": "https://github.com/swicken/cat-spinner"
+      "homepage": "https://github.com/arturogarrido/claudinho/tree/main/packages/plugin"
     },
     {
       "name": "boss-fight",
@@ -899,6 +946,22 @@
       "homepage": "https://github.com/OneWave-AI/claude-code-mods/tree/main/boss-fight"
     },
     {
+      "name": "usage-pet",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/manson341349-beep/claude-desktop-mods.git",
+        "path": "plugins/usage-pet",
+        "sha": "b72f8ad5e624024538e8663d529c3f5db2d71b00"
+      },
+      "description": "Desktop app: Clawd the pixel pet levels up beside rings for context, limits and cache time",
+      "category": "fun",
+      "author": {
+        "name": "manson341349-beep",
+        "url": "https://github.com/manson341349-beep"
+      },
+      "homepage": "https://github.com/manson341349-beep/claude-desktop-mods/tree/main/plugins/usage-pet"
+    },
+    {
       "name": "minefield",
       "source": {
         "source": "git-subdir",
@@ -913,6 +976,21 @@
         "url": "https://github.com/reporails"
       },
       "homepage": "https://github.com/reporails/arcade/tree/main/minefield"
+    },
+    {
+      "name": "cat-spinner",
+      "source": {
+        "source": "github",
+        "repo": "swicken/cat-spinner",
+        "sha": "90e644a8b18c04add10d4bcb963743e000ed8925"
+      },
+      "description": "A pixel-art cat walks above the spinner, plays with yarn and sits to think with Claude",
+      "category": "fun",
+      "author": {
+        "name": "swicken",
+        "url": "https://github.com/swicken"
+      },
+      "homepage": "https://github.com/swicken/cat-spinner"
     }
   ]
 }

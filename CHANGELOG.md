@@ -2,6 +2,14 @@
 
 New mods, curation decisions and fixes, newest first. Entries from 2026-10-05 on are written by the [daily run](automation/README.md).
 
+## 2026-12-07
+
+- Added five mods, each read in full, tested on Claude Code 2.1.337 and pinned to the reviewed commit: [automode](https://github.com/mralexivy/AutoMode) (#6, after its README fixes), [agent-usage-guard](https://github.com/rbartoli/agent-usage-guard), [hal-session-auto-rename](https://github.com/vinta/hal-9000/tree/main/plugins/hal-session-auto-rename), [readable-layout](https://github.com/GarvitNangru/claude-code-mods/tree/main/mods/readable-layout) and [claudinho](https://github.com/arturogarrido/claudinho/tree/main/packages/plugin).
+- Reviewed and passed on 16 more; every reason is in `data/curation-log.json`.
+- Refreshed the star counts of every listed mod and checked each one still exists, isn't archived and still has its folder; every pinned mod still validates on 2.1.337.
+- Removed ccprogress, which its author archived once Claude Desktop shipped task progress, and followed cockpit's move to its author's renamed account.
+- hal-grammar-check's tagline now says it uses Haiku by default.
+
 ## 2026-11-17
 
 - Added five mods, each read in full, tested on Claude Code 2.1.326 and pinned for install from here: [usage-pet](https://github.com/manson341349-beep/claude-desktop-mods/tree/main/plugins/usage-pet) (#5), [flightdeck](https://github.com/scasella/claude-flightdeck), [diffr](https://github.com/devdotfast/whiteboard/tree/main/diffr/packages/claude-code/plugin), [prismantis](https://github.com/NahumLitvin/prismantis/tree/main/plugin) and [headroom-snip](https://github.com/headroomlabs-ai/headroom/tree/main/plugins/headroom-snip).
