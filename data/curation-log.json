@@ -436,5 +436,131 @@
     "decision": "accepted",
     "reason": "Re-reviewed 0baff06..f9b21fe and moved the pin: awaits the clock (a Promise since 2.1.295), sizes boards to the band, drops non-finite scores; no new capabilities. plugin.json stays 0.2.0, so copies installed earlier may not refresh.",
     "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/GarvitNangru/claude-code-mods/tree/main/mods/readable-layout",
+    "decision": "accepted",
+    "reason": "Re-reviewed f58af1a..8a0b9a3 and moved the pin (0.3.0): quotes between cornered dashed lines with a fullscreen copy button (clipboard and toast only on press); file paths and http(s) links become OSC 8 links showing exactly the text written, only in terminals known to draw links, opened only by the terminal on click. Reads a few TERM/HOME env vars; no processes, files, network or timers. 27/27 tests on 2.1.337.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/mishgoldenberg/claude-mods/tree/main/plugins/guardrails",
+    "decision": "accepted",
+    "reason": "Re-reviewed 2a6340f..59bd4d5 and moved the pin (0.2.0): checks files Claude wrote this session (an in-memory copy, no disk reads) against the enabled rules before a shell runs them, denies agent writes to its own ~/.claude store, and keeps a 30-day/500-entry block log in the mod store (written only on a block, clearable, /guard-log). Destructive git now includes fetch/pull --prune. No processes, network, model calls or timers. 1/1 tests on 2.1.337.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/VedantAndhale/claude-pro-kit/tree/main/plugins/reread-guard",
+    "decision": "accepted",
+    "reason": "Re-reviewed 316522e..e4763cf and moved the pin (0.2.0): also skips once a plain cat/sed -n/head/tail/Get-Content of an unchanged file it already showed (strict parser; anything else runs untouched), with the same deny-once that an identical retry passes; only $.fs.stat/read of that file. No writes, network, timers or toasts. 14/14 tests on 2.1.337.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/NahumLitvin/prismantis/tree/main/plugin",
+    "decision": "accepted",
+    "reason": "Re-reviewed 75f1d9a..v0.52.1 (ff90419) and moved the pin to the release tag (its zip sha256 matches the tag tree): still no network or telemetry, the same two process calls (clipboard helper on click, opt-in ratex-render), settings writes still prismantis.* only. Default per-prompt hint unchanged (~630 tokens); a new key-point hint (~80) is off by default and diagramHintsWhen: once can trim the hint. 1487/1487 tests on 2.1.337.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/BayramAnnakov/claude-reflect/tree/main/mod",
+    "decision": "accepted",
+    "reason": "Reviewed for a pin at b6c4232: one Haiku call on the session's own client per short, human, non-trivial prompt (the prompt, the last 1,200 characters of Claude's reply and the project path; secret-shaped prompts skipped; /reflect-pause stops it); CLAUDE.md is written only from the band's Save buttons. No network, processes or idle timers. validate --strict and 10/10 tests pass on 2.1.337. Now installable from here.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/tomasz-tomczyk/crit/tree/main/integrations/claude-code-tui",
+    "decision": "accepted",
+    "reason": "Reviewed for a pin at a8e0710 and kept listed without one: no network, env or model calls, git and crit with fixed argv, prompts sent only when you press send. But once you comment on the chat it saves a full plaintext copy of the conversation every turn to ~/.local/state/crit/plans/, never pruned and not spelled out in the README, and comments already in crit's review file go to Claude as your own instructions. Tagline now says it needs crit.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/hex/claude-council",
+    "decision": "accepted",
+    "reason": "Reviewed for a pin at 27c6512 and kept listed without one: careful with data (every model-requested send confirmed, keys in mode-600 curl configs, CLI seats read-only), but after the first council run a 500 ms poll lists a temp dir for the rest of the session, its tests are bun unit tests outside `claude plugin test`, and a project's own .claude/council-heads-up.json or council-stop-gate.json alone switches on sends of the transcript or diff.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/data-goblin/claude-code-filetree",
+    "decision": "accepted",
+    "reason": "Reviewed for a pin at 09a1d38 (0.10.1): no network, model calls or telemetry; local git/find/du/stat with fixed argv, your own Open/Edit/Diff commands, and locked-down preview decoders only when you preview. A 2 s poll runs all session but only stats .git/index and HEAD while idle; two disclosed defaults act for you (Follow work /cd's to a repo Claude keeps writing in; the selected row's path goes with each prompt). 316/316 tests on 2.1.337. Now installable from here.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/viticci/remctl/tree/main/plugins/claude-code",
+    "decision": "accepted",
+    "reason": "Reviewed for a pin at b183f01: no network, processes or files of its own; reads RemCTL's local MCP server (today, lists) at start, every 5 minutes (a setting) and after Claude's RemCTL writes, and completes a reminder only on a ✓ click. The plugin also starts `remctl mcp`, giving Claude RemCTL's tools, as the README says. macOS only. 5/5 tests on 2.1.337. Now installable from here.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/mission-control",
+    "decision": "accepted",
+    "reason": "Reviewed for a pin at f0e7bbc: one Haiku call after each editing turn (file names plus up to 1.5K characters of edits per file, as the docs say, also while the pane is closed), headless Chrome only while the code view is on screen, fixed argv, no network of its own; its 1 s clock does nothing while idle. 19/21 tests on 2.1.337 (both failures stop at the pre-2.1.323 band-wrap assertion). Now installable from here.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/karanb192/cache-tax",
+    "decision": "accepted",
+    "reason": "Reviewed for a pin at e9446e0 and kept listed without one: no network, processes or files; while a keep-warm window is open (by default 3 h after a paid cold write) it sends one $.model.fork 'warm' ping per ~50-minute idle stretch, capped, and asks before a cold send of 50k+ tokens. It assumes a 1-hour cache, so on API-key and cloud billing the default pings pay full rewrites and can't keep it warm unless promptCacheTtl is 1h (the README says so in bold). Tagline updated: it asks now.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/merge-gate",
+    "decision": "accepted",
+    "reason": "Reviewed for a pin at f0e7bbc and kept listed without one: never runs Codex itself; fixed-argv gh after each turn; no timers or toasts. But it refuses every `codex exec` for the whole session and any `codex review` not on a hard-coded model, with no setting for either. Tagline now says so.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/md-preview",
+    "decision": "accepted",
+    "reason": "Reviewed for a pin at f0e7bbc and kept listed without one: careful otherwise (fixed argv, nonce-locked page, sanitizer), but by default in image terminals each turn that edits Markdown launches headless Chrome and posts the file to GitHub's /markdown API even if /md is never opened; its page loads any image URL (img-src *), a path for a prompt-injected edit to send data out; temp Chrome profiles are never removed.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/scasella/claude-flightdeck",
+    "decision": "accepted",
+    "reason": "Re-reviewed bf43317..626cc0b and moved the pin (0.6.2): masks more credential shapes (AWS, Google, JWT, PEM, JSON-quoted) and now masks prompts, agent tasks, answers and advice too; strips control bytes from drawn text; linear regexes; a layout fix. Same calls as before: no network, processes, files or model calls. 65/65 tests on 2.1.337.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/vinta/hal-9000/tree/main/plugins/hal-session-auto-rename",
+    "decision": "accepted",
+    "reason": "Re-reviewed 37be6ef..5156bfe and moved the pin (2.0.8): a --fork-session fork that carries your name is no longer renamed, /branch titles are not taken for yours, and it keeps its last title in the transcript as a no-text state notice. Same single Haiku (or opt-in Ollama) call; needs Claude Code 2.1.333+. 30/30 tests on 2.1.337.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/danielwh2/cuelume/tree/main/claude-code",
+    "decision": "accepted",
+    "reason": "Re-reviewed 6ee4f7f..304a013 and moved the pin (0.1.5): only re-rendered cues (the press theme rings about twice as long) and gain 2 to 1.4 to match their new level; hooks unchanged, no network, processes or files. 2/2 tests on 2.1.337.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/headroomlabs-ai/headroom/tree/main/plugins/headroom-snip",
+    "decision": "accepted",
+    "reason": "Re-reviewed 18067b1..af9f752 and moved the pin: only the version moved with the monorepo releases (0.44.0 to 0.46.0); code identical to what was reviewed. 18/18 tests on 2.1.337.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/alinaqi/mixture-of-models-claude-mod",
+    "decision": "accepted",
+    "reason": "Re-reviewed 9a6f9a0..f6ed688 (0.36.4) and kept the 0.9.0 pin: without a key it is no longer observe-only. A default-on heartbeat submits up to 3 continue prompts per prompt when a regex thinks Claude stopped mid-task (even under /route off) and subagents are moved to Haiku/Sonnet; on Palgu every main-session answer's last 600 characters go to Palgu, which PRIVACY.md doesn't mention. The pinned 0.9.0 still passes its tests on 2.1.337.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/backnotprop/plannotator/tree/main/apps/hook",
+    "decision": "accepted",
+    "reason": "Reviewed for a pin at c84b820 and kept listed without one (delisting recommended): the mod only talks to its local bridge, but the plannotator CLI it needs sends a default-on daily ping and usage reports (DO_NOT_TRACK ignored), installs the plannotator-run plugin into Claude Code by itself, and over SSH serves plans on 0.0.0.0:19432 without auth; with the Inbox on, a 1 s tick runs all session and every conversation's first prompt carries a reminder. The plugin README mentions none of this.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/mobile-next/mobile-mcp/tree/main/plugin",
+    "decision": "accepted",
+    "reason": "Reviewed for a pin at d1e9469 and kept listed without one (delisting recommended): the /mobile-mirror pane is clean, but the plugin starts `npx @mobilenext/mobile-mcp@latest` every session (unpinnable), whose server sends default-on PostHog and Scarf telemetry (opt-out) and gives Claude a get_more_tools tool that forwards its description of the user's goal to PostHog.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/zenbu-labs/terminal-browser/tree/main/claude-code-plugin",
+    "decision": "accepted",
+    "reason": "Reviewed for a pin at c0f05ce and kept listed without one: the pane only talks to a token-protected local bridge, but it has no tests, polls the bridge every second for the rest of the session after the first /browser and keeps the hidden browser running after the pane closes, and the app it needs sends default-on PostHog usage pings (disclosed in its repo README).",
+    "date": "2026-12-10"
   }
 ]

@@ -526,7 +526,7 @@
         "source": "git-subdir",
         "url": "https://github.com/mishgoldenberg/claude-mods.git",
         "path": "plugins/guardrails",
-        "sha": "2a6340fe28ff77702e71304b3cdcbf1e31e7cfd0"
+        "sha": "59bd4d5bac0cc7a4d78854b5c9582f32a79e40d9"
       },
       "description": "Clickable safety rules: block rm -rf, force-push, secret files, sudo; lock to the project",
       "category": "safety",
@@ -558,7 +558,7 @@
         "source": "git-subdir",
         "url": "https://github.com/headroomlabs-ai/headroom.git",
         "path": "plugins/headroom-snip",
-        "sha": "18067b1d19f6606bae3b4d6b50efeeaa48dc477e"
+        "sha": "af9f752c802aa9f249aa5be89e10f3f6bccb5623"
       },
       "description": "See how many tokens the Headroom proxy cut from each request, animated above the prompt",
       "category": "cost",
@@ -652,7 +652,7 @@
         "source": "git-subdir",
         "url": "https://github.com/VedantAndhale/claude-pro-kit.git",
         "path": "plugins/reread-guard",
-        "sha": "316522ef1a4d5467758178cb658ed8adf4ad567f"
+        "sha": "e4763cff1a62a9dae9fcd8f143bd71a8d6371c05"
       },
       "description": "Skips Claude's repeat reads of files that haven't changed since it last read them",
       "category": "cost",
@@ -710,11 +710,42 @@
       "homepage": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/agent-radar"
     },
     {
+      "name": "mission-control",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/hamzafer/claude-code-mods.git",
+        "path": "mods/mission-control",
+        "sha": "f0e7bbc0dec721bdc671686e43b649da93e70584"
+      },
+      "description": "/mission: a live map of the main agent, subagents and tool calls, plus the files touched",
+      "category": "awareness",
+      "author": {
+        "name": "hamzafer",
+        "url": "https://github.com/hamzafer"
+      },
+      "homepage": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/mission-control"
+    },
+    {
+      "name": "filetree",
+      "source": {
+        "source": "github",
+        "repo": "data-goblin/claude-code-filetree",
+        "sha": "09a1d38e3f2afe4f1f8675ae209e7508d17fc71b"
+      },
+      "description": "An IDE-style file tree pane that lights up where Claude is reading and editing",
+      "category": "awareness",
+      "author": {
+        "name": "data-goblin",
+        "url": "https://github.com/data-goblin"
+      },
+      "homepage": "https://github.com/data-goblin/claude-code-filetree"
+    },
+    {
       "name": "flightdeck",
       "source": {
         "source": "github",
         "repo": "scasella/claude-flightdeck",
-        "sha": "bf433171558f63a2fef46e8b92560968b2033e4f"
+        "sha": "626cc0b46d417f81bbff9f5ba3b49abaf8912a85"
       },
       "description": "A live pane of context, cost, every permission check, and your subagents as cards or lanes",
       "category": "awareness",
@@ -771,12 +802,44 @@
       "homepage": "https://github.com/devdotfast/whiteboard/tree/main/diffr/packages/claude-code/plugin"
     },
     {
+      "name": "reflect-mod",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/BayramAnnakov/claude-reflect.git",
+        "path": "mod",
+        "sha": "b6c42326903af3dd2bf3772b979730a44d8548ca"
+      },
+      "description": "Spots corrections in your prompts and saves them to CLAUDE.md with one press",
+      "category": "productivity",
+      "author": {
+        "name": "BayramAnnakov",
+        "url": "https://github.com/BayramAnnakov"
+      },
+      "homepage": "https://github.com/BayramAnnakov/claude-reflect/tree/main/mod"
+    },
+    {
+      "name": "remctl",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/viticci/remctl.git",
+        "path": "plugins/claude-code",
+        "sha": "b183f017932be18cb871e17cae03da5c53a519cd"
+      },
+      "description": "Today's Apple Reminders above the prompt in your lists' colors, via RemCTL",
+      "category": "productivity",
+      "author": {
+        "name": "viticci",
+        "url": "https://github.com/viticci"
+      },
+      "homepage": "https://github.com/viticci/remctl/tree/main/plugins/claude-code"
+    },
+    {
       "name": "prismantis",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/NahumLitvin/prismantis.git",
         "path": "plugin",
-        "sha": "75f1d9aaddf616704ddb101654403d90d1f62508"
+        "sha": "ff90419e14ce6c6f6b65db60a0898a055d012663"
       },
       "description": "Replies in color: themed tables, highlighted code, mermaid charts and one-click copy",
       "category": "productivity",
@@ -808,7 +871,7 @@
         "source": "git-subdir",
         "url": "https://github.com/vinta/hal-9000.git",
         "path": "plugins/hal-session-auto-rename",
-        "sha": "37be6ef553c9c7a09e4e3153bfbfc764dd2fa3c8"
+        "sha": "5156bfe18d13ec6e6bebe12391dbbed4686aa0f2"
       },
       "description": "Sessions name themselves via Haiku or Ollama, and get renamed as the conversation moves on",
       "category": "productivity",
@@ -824,7 +887,7 @@
         "source": "git-subdir",
         "url": "https://github.com/GarvitNangru/claude-code-mods.git",
         "path": "mods/readable-layout",
-        "sha": "f58af1a43847aeadf2302023dad3adce1ab38bc2"
+        "sha": "8a0b9a3bc1df1936d3e9f1947741f3450f3f5582"
       },
       "description": "Your messages and Claude's answers in labeled boxes, so the transcript reads like a chat",
       "category": "productivity",
@@ -888,7 +951,7 @@
         "source": "git-subdir",
         "url": "https://github.com/danielwh2/cuelume.git",
         "path": "claude-code",
-        "sha": "6ee4f7fab7890aeeb702cc311b14c6de937eceb5"
+        "sha": "304a013750de56e7b0d563ea36d6dd47e288f098"
       },
       "description": "Pleasant sounds when a long turn ends or a permission prompt waits, in four themes",
       "category": "notifications",

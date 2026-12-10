@@ -7,7 +7,7 @@
     "category": "official",
     "emoji": "📄",
     "tagline": "Built-in: loads AGENTS.md files as project instructions, the way CLAUDE.md is loaded",
-    "stars": 159289,
+    "stars": 158727,
     "license": null
   },
   {
@@ -18,7 +18,7 @@
     "category": "official",
     "emoji": "🔍",
     "tagline": "The built-in /diff pane as a mod: uncommitted changes beside the transcript, kept live",
-    "stars": 159289,
+    "stars": 158727,
     "license": null
   },
   {
@@ -29,7 +29,7 @@
     "category": "official",
     "emoji": "🏗️",
     "tagline": "/modernize: assess a legacy codebase, map it, mine its rules, then upgrade it with proof",
-    "stars": 49885,
+    "stars": 49543,
     "license": "Apache-2.0"
   },
   {
@@ -60,7 +60,7 @@
     "category": "official",
     "emoji": "💥",
     "tagline": "Holds risky shell commands and shows what they'd change, with Proceed and Cancel buttons",
-    "stars": 1702,
+    "stars": 1595,
     "license": "Apache-2.0",
     "marketplace": {
       "name": "blast-radius",
@@ -80,7 +80,7 @@
     "category": "official",
     "emoji": "🎞️",
     "tagline": "Step through the file edits Claude made last turn, one diff at a time, in a pane",
-    "stars": 1702,
+    "stars": 1595,
     "license": "Apache-2.0",
     "marketplace": {
       "name": "replay-theater",
@@ -100,7 +100,7 @@
     "category": "official",
     "emoji": "🌦️",
     "tagline": "A weather forecast for your context window above the prompt, with a chart of recent turns",
-    "stars": 1702,
+    "stars": 1595,
     "license": "Apache-2.0",
     "marketplace": {
       "name": "token-weather",
@@ -119,8 +119,8 @@
     "authorUrl": "https://github.com/hamzafer",
     "category": "safety",
     "emoji": "🚪",
-    "tagline": "Holds `gh pr merge` until CI is green and a Codex review has run on the PR",
-    "stars": 560,
+    "tagline": "Holds `gh pr merge` until CI is green and Codex reviewed the PR; refuses `codex exec`",
+    "stars": 548,
     "license": "MIT"
   },
   {
@@ -201,7 +201,7 @@
         "source": "git-subdir",
         "url": "https://github.com/mishgoldenberg/claude-mods.git",
         "path": "plugins/guardrails",
-        "sha": "2a6340fe28ff77702e71304b3cdcbf1e31e7cfd0"
+        "sha": "59bd4d5bac0cc7a4d78854b5c9582f32a79e40d9"
       }
     }
   },
@@ -266,7 +266,7 @@
     "category": "cost",
     "emoji": "✂️",
     "tagline": "See how many tokens the Headroom proxy cut from each request, animated above the prompt",
-    "stars": 82085,
+    "stars": 81811,
     "license": "Apache-2.0",
     "marketplace": {
       "name": "headroom-snip",
@@ -274,7 +274,7 @@
         "source": "git-subdir",
         "url": "https://github.com/headroomlabs-ai/headroom.git",
         "path": "plugins/headroom-snip",
-        "sha": "18067b1d19f6606bae3b4d6b50efeeaa48dc477e"
+        "sha": "af9f752c802aa9f249aa5be89e10f3f6bccb5623"
       }
     }
   },
@@ -286,7 +286,7 @@
     "category": "cost",
     "emoji": "🪙",
     "tagline": "Finds the ghost tokens eating your context window, with a usage band above the prompt",
-    "stars": 3333,
+    "stars": 3300,
     "license": "NOASSERTION"
   },
   {
@@ -316,8 +316,8 @@
     "authorUrl": "https://github.com/karanb192",
     "category": "cost",
     "emoji": "♨️",
-    "tagline": "Keeps the 1-hour prompt cache warm on breaks and stops one costly cold send to warn you",
-    "stars": 518,
+    "tagline": "Keeps the 1-hour prompt cache warm on breaks and asks before a costly cold send",
+    "stars": 505,
     "license": "MIT"
   },
   {
@@ -425,7 +425,7 @@
         "source": "git-subdir",
         "url": "https://github.com/VedantAndhale/claude-pro-kit.git",
         "path": "plugins/reread-guard",
-        "sha": "316522ef1a4d5467758178cb658ed8adf4ad567f"
+        "sha": "e4763cff1a62a9dae9fcd8f143bd71a8d6371c05"
       }
     }
   },
@@ -509,7 +509,7 @@
     "category": "awareness",
     "emoji": "📱",
     "tagline": "/mobile-mirror: a live, clickable phone or emulator screen in a pane, plus automation",
-    "stars": 11344,
+    "stars": 11250,
     "license": "Apache-2.0"
   },
   {
@@ -520,7 +520,7 @@
     "category": "awareness",
     "emoji": "🌐",
     "tagline": "A real browser in a pane that Claude can drive: preview sites and HTML in the terminal",
-    "stars": 5396,
+    "stars": 5334,
     "license": "MIT"
   },
   {
@@ -562,8 +562,17 @@
     "category": "awareness",
     "emoji": "🛰️",
     "tagline": "/mission: a live map of the main agent, subagents and tool calls, plus the files touched",
-    "stars": 560,
-    "license": "MIT"
+    "stars": 548,
+    "license": "MIT",
+    "marketplace": {
+      "name": "mission-control",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/hamzafer/claude-code-mods.git",
+        "path": "mods/mission-control",
+        "sha": "f0e7bbc0dec721bdc671686e43b649da93e70584"
+      }
+    }
   },
   {
     "name": "filetree",
@@ -573,8 +582,16 @@
     "category": "awareness",
     "emoji": "🌳",
     "tagline": "An IDE-style file tree pane that lights up where Claude is reading and editing",
-    "stars": 558,
-    "license": "MIT"
+    "stars": 543,
+    "license": "MIT",
+    "marketplace": {
+      "name": "filetree",
+      "source": {
+        "source": "github",
+        "repo": "data-goblin/claude-code-filetree",
+        "sha": "09a1d38e3f2afe4f1f8675ae209e7508d17fc71b"
+      }
+    }
   },
   {
     "name": "flightdeck",
@@ -591,7 +608,7 @@
       "source": {
         "source": "github",
         "repo": "scasella/claude-flightdeck",
-        "sha": "bf433171558f63a2fef46e8b92560968b2033e4f"
+        "sha": "626cc0b46d417f81bbff9f5ba3b49abaf8912a85"
       }
     }
   },
@@ -685,7 +702,7 @@
     "category": "productivity",
     "emoji": "🗒️",
     "tagline": "Mark up Claude's plans and diffs in a review UI and send your annotations back",
-    "stars": 17397,
+    "stars": 17090,
     "license": "Apache-2.0"
   },
   {
@@ -727,8 +744,17 @@
     "category": "productivity",
     "emoji": "🪞",
     "tagline": "Spots corrections in your prompts and saves them to CLAUDE.md with one press",
-    "stars": 2028,
-    "license": "MIT"
+    "stars": 2020,
+    "license": "MIT",
+    "marketplace": {
+      "name": "reflect-mod",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/BayramAnnakov/claude-reflect.git",
+        "path": "mod",
+        "sha": "b6c42326903af3dd2bf3772b979730a44d8548ca"
+      }
+    }
   },
   {
     "name": "crit-tui",
@@ -737,8 +763,8 @@
     "authorUrl": "https://github.com/tomasz-tomczyk",
     "category": "productivity",
     "emoji": "💬",
-    "tagline": "Comment on the conversation, your diff or a file in a pane; Claude replies in threads",
-    "stars": 1413,
+    "tagline": "Comment on the chat, your diff or a file in a pane; Claude replies in threads (needs crit)",
+    "stars": 1398,
     "license": "MIT"
   },
   {
@@ -760,8 +786,17 @@
     "category": "productivity",
     "emoji": "✅",
     "tagline": "Today's Apple Reminders above the prompt in your lists' colors, via RemCTL",
-    "stars": 716,
-    "license": "MIT"
+    "stars": 711,
+    "license": "MIT",
+    "marketplace": {
+      "name": "remctl",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/viticci/remctl.git",
+        "path": "plugins/claude-code",
+        "sha": "b183f017932be18cb871e17cae03da5c53a519cd"
+      }
+    }
   },
   {
     "name": "prismantis",
@@ -771,7 +806,7 @@
     "category": "productivity",
     "emoji": "🌈",
     "tagline": "Replies in color: themed tables, highlighted code, mermaid charts and one-click copy",
-    "stars": 565,
+    "stars": 558,
     "license": "MIT",
     "marketplace": {
       "name": "prismantis",
@@ -779,7 +814,7 @@
         "source": "git-subdir",
         "url": "https://github.com/NahumLitvin/prismantis.git",
         "path": "plugin",
-        "sha": "75f1d9aaddf616704ddb101654403d90d1f62508"
+        "sha": "ff90419e14ce6c6f6b65db60a0898a055d012663"
       }
     }
   },
@@ -830,7 +865,7 @@
         "source": "git-subdir",
         "url": "https://github.com/vinta/hal-9000.git",
         "path": "plugins/hal-session-auto-rename",
-        "sha": "37be6ef553c9c7a09e4e3153bfbfc764dd2fa3c8"
+        "sha": "5156bfe18d13ec6e6bebe12391dbbed4686aa0f2"
       }
     }
   },
@@ -861,7 +896,7 @@
         "source": "git-subdir",
         "url": "https://github.com/GarvitNangru/claude-code-mods.git",
         "path": "mods/readable-layout",
-        "sha": "f58af1a43847aeadf2302023dad3adce1ab38bc2"
+        "sha": "8a0b9a3bc1df1936d3e9f1947741f3450f3f5582"
       }
     }
   },
@@ -974,7 +1009,7 @@
         "source": "git-subdir",
         "url": "https://github.com/danielwh2/cuelume.git",
         "path": "claude-code",
-        "sha": "6ee4f7fab7890aeeb702cc311b14c6de937eceb5"
+        "sha": "304a013750de56e7b0d563ea36d6dd47e288f098"
       }
     }
   },
