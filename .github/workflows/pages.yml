@@ -39,21 +39,40 @@ jobs:
           # After a refresh, build from the branch head, which has the new data.
           ref: main
 
-      - uses: actions/setup-node@v7
+      # A run that committed nothing (the daily run while it has no key, a refresh with
+      # no changes) leaves main where it started: the site already shows that commit.
+      - name: Skip when main hasn't moved since the run that triggered this
+        id: moved
+        env:
+          EVENT: ${{ github.event_name }}
+          STARTED_AT: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          if [ "$EVENT" = workflow_run ] && [ "$(git rev-parse HEAD)" = "$STARTED_AT" ]; then
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+            echo "::notice::main is still at $STARTED_AT, which is already deployed."
+          fi
+
+      - if: steps.moved.outputs.skip != 'true'
+        uses: actions/setup-node@v7
         with:
           node-version: 22
 
       - name: Test the site's logic
+        if: steps.moved.outputs.skip != 'true'
         run: node --test scripts/test/site.test.mjs
 
       - name: Build site/data.json and copy images
+        if: steps.moved.outputs.skip != 'true'
         run: node scripts/build-site.mjs
 
-      - uses: actions/configure-pages@v6
+      - if: steps.moved.outputs.skip != 'true'
+        uses: actions/configure-pages@v6
 
-      - uses: actions/upload-pages-artifact@v5
+      - if: steps.moved.outputs.skip != 'true'
+        uses: actions/upload-pages-artifact@v5
         with:
           path: site
 
       - id: deployment
+        if: steps.moved.outputs.skip != 'true'
         uses: actions/deploy-pages@v5

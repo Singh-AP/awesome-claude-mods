@@ -44,6 +44,13 @@ jobs:
           GH_TOKEN: ${{ secrets.MODS_SCAN_TOKEN || github.token }}
         run: node scripts/scan-mods.mjs --budget-min "${{ github.event.inputs.budget || '20' }}"
 
+      # Stars of the curated list, plus a warning on this run for any listed mod
+      # whose repo is gone, moved or archived, or whose pin no longer installs.
+      - name: Refresh the curated list
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/refresh-community.mjs
+
       - name: Rebuild the catalog and the README counts
         run: node scripts/build-catalog.mjs && node scripts/build-readme.mjs
 

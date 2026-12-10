@@ -574,7 +574,7 @@
         "source": "git-subdir",
         "url": "https://github.com/hamzafer/claude-code-mods.git",
         "path": "mods/usage-meter",
-        "sha": "fc5130427799f69852055add193161080bd054d6"
+        "sha": "f0e7bbc0dec721bdc671686e43b649da93e70584"
       },
       "description": "Your plan's 5-hour and 7-day limits as small bars above the prompt, with reset countdowns",
       "category": "cost",
@@ -699,9 +699,9 @@
         "source": "git-subdir",
         "url": "https://github.com/hamzafer/claude-code-mods.git",
         "path": "mods/agent-radar",
-        "sha": "fc5130427799f69852055add193161080bd054d6"
+        "sha": "f0e7bbc0dec721bdc671686e43b649da93e70584"
       },
-      "description": "One live line per running subagent above the prompt: time, tool count, what it's doing",
+      "description": "A live line per running subagent or background shell above the prompt, with its model",
       "category": "awareness",
       "author": {
         "name": "hamzafer",
@@ -729,7 +729,7 @@
       "source": {
         "source": "github",
         "repo": "jarrodwatts/claude-image-view",
-        "sha": "b3c412bb6d167cafade79148e95f9114ee1aad7c"
+        "sha": "370b8e7bc0708bebe9762e63534f7ca18bc3e802"
       },
       "description": "Thumbnails of the images you paste, above the prompt, instead of bare [Image #1] tags",
       "category": "awareness",
@@ -792,7 +792,7 @@
         "source": "git-subdir",
         "url": "https://github.com/hamzafer/claude-code-mods.git",
         "path": "mods/where-am-i",
-        "sha": "fc5130427799f69852055add193161080bd054d6"
+        "sha": "f0e7bbc0dec721bdc671686e43b649da93e70584"
       },
       "description": "A live recap above the prompt: the goal, what Claude is doing, what waits on you, next",
       "category": "productivity",
@@ -851,6 +851,22 @@
       "homepage": "https://github.com/bendrucker/claude/tree/main/plugins/run-command"
     },
     {
+      "name": "second-opinion",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/juanmhidalgo/claude-plugins.git",
+        "path": "second-opinion",
+        "sha": "549f24ae72dea63a79eee4995d0c407a075697dc"
+      },
+      "description": "Ask Codex, Gemini, Copilot or another Claude to review a diff; a band shows the wait",
+      "category": "productivity",
+      "author": {
+        "name": "juanmhidalgo",
+        "url": "https://github.com/juanmhidalgo"
+      },
+      "homepage": "https://github.com/juanmhidalgo/claude-plugins/tree/master/second-opinion"
+    },
+    {
       "name": "auto-checkpoint",
       "source": {
         "source": "git-subdir",
@@ -888,7 +904,7 @@
         "source": "git-subdir",
         "url": "https://github.com/hamzafer/claude-code-mods.git",
         "path": "mods/snake",
-        "sha": "fc5130427799f69852055add193161080bd054d6"
+        "sha": "f0e7bbc0dec721bdc671686e43b649da93e70584"
       },
       "description": "Snake in a pane while Claude works, paused the moment it's done",
       "category": "fun",
@@ -903,7 +919,7 @@
       "source": {
         "source": "github",
         "repo": "sezaakgun/cc-arcade",
-        "sha": "0baff06d31295850283c2eebe052f39bbc35473f"
+        "sha": "f9b21fedb3b5e4b7e02bc569783acf508958ab16"
       },
       "description": "Snake, Tetris, 2048, Minesweeper, Pong and more above the prompt, plus a pet that grows",
       "category": "fun",

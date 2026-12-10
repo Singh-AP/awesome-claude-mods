@@ -298,5 +298,143 @@
     "decision": "rejected",
     "reason": "Polished and safe (its only network call is a disclosed GitHub releases check), but it pushes Claude to keep its bars without saying so in the README: default-on system-prompt rules, the 4th edit of a turn refused until a bar exists, and a turn sent back once when a bar is left open; it also runs a 1 s timer all session.",
     "date": "2026-12-07"
+  },
+  {
+    "url": "https://github.com/jarrodwatts/claude-image-view",
+    "decision": "accepted",
+    "reason": "Re-reviewed b3c412b..370b8e7 and moved the pin: its 200 ms draft poll no longer re-reads or redraws when nothing changed; it adds a one-off macOS sips conversion for non-PNG pastes (fixed argv, no shell), a pure-JS PNG decoder for colored-block previews in terminals without images, and Windows and CLAUDE_CODE_TMPDIR paths. No network. 19/19 tests on 2.1.337.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/juanmhidalgo/claude-plugins/tree/master/second-opinion",
+    "decision": "accepted",
+    "reason": "Read register.ts and lib.ts at 549f24a: display only (a band while an ask script runs; 1 s redraw only then), no network, files, processes or model calls. The user-only /second-opinion sends a diff or file under 8K characters to the chosen CLI (Codex, Gemini, Copilot or Claude) in read-only or plan mode; the scripts' --writable mode is never used by the skill, and secret redaction is a prompt instruction, not code. validate --strict and 8/8 tests pass on 2.1.337.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/Arjun0014/project-sentinel/tree/main/plugins/project-sentinel",
+    "decision": "rejected",
+    "reason": "No network of its own, but a fresh install injects a persona ('this session is being evaluated…', labelled as set by the user) and Autopilot rules into every session's system prompt and forces xhigh effort on every request; on macOS it keeps `top` running plus a `sysctl` every 2 s all session, and Autopilot runs /clear and continues on its own at 70%.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/yuzushi-dev/Sando/tree/main/adapters/claude/sando",
+    "decision": "rejected",
+    "reason": "The mod is only a status line that spawns node after tool calls; the output bounding is classic shell hooks plus an always-on MCP server that writes redacted artifacts into the project, appends `.sando/` to a tracked .gitignore, and re-reads the transcript every turn. Telemetry is opt-in and disclosed.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/arthur-ai/arthur-engine/tree/dev/integrations/claude-code-observability/mod-spend-breaker",
+    "decision": "rejected",
+    "reason": "Clean and local (spend comes from each request's usage), but experimental by its own label, and the default $0.10-per-5-minutes cap is below one first request on Opus or Sonnet, so it pauses nearly every session at once; the cap is env-only. Worth another look with a realistic default or a setting.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/digital-stoic-org/agent-skills/tree/main/park/modtest",
+    "decision": "rejected",
+    "reason": "A sandbox for the author's own mod experiments, not published or meant to install.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/jrengmusic/carol/tree/main/claude",
+    "decision": "rejected",
+    "reason": "An opinionated role-orchestration framework; the mod only serves that framework.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/B1Digital/icitech-claude-plugins/tree/main/plugins/ekip",
+    "decision": "rejected",
+    "reason": "Routes a team's own role agents by a team-specific marker; not a general mod.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/sidrus/frie-skills/tree/main/plugins/frie-aspnet",
+    "decision": "rejected",
+    "reason": "One person's coding standards packaged as a plugin, with a hook that denies edits until the author's reference files are read; not a general mod.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/sidrus/frie-skills/tree/main/plugins/frie-dotnet",
+    "decision": "rejected",
+    "reason": "One person's coding standards packaged as a plugin, with a hook that denies edits until the author's reference files are read; not a general mod.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/sidrus/frie-skills/tree/main/plugins/frie-gamedev",
+    "decision": "rejected",
+    "reason": "One person's coding standards packaged as a plugin, with a hook that denies edits until the author's reference files are read; not a general mod.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/sidrus/frie-skills/tree/main/plugins/frie-java",
+    "decision": "rejected",
+    "reason": "One person's coding standards packaged as a plugin, with a hook that denies edits until the author's reference files are read; not a general mod.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/sidrus/frie-skills/tree/main/plugins/frie-neoforge",
+    "decision": "rejected",
+    "reason": "One person's coding standards packaged as a plugin, with a hook that denies edits until the author's reference files are read; not a general mod.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/sidrus/frie-skills/tree/main/plugins/frie-python",
+    "decision": "rejected",
+    "reason": "One person's coding standards packaged as a plugin, with a hook that denies edits until the author's reference files are read; not a general mod.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/sidrus/frie-skills/tree/main/plugins/frie-typescript",
+    "decision": "rejected",
+    "reason": "One person's coding standards packaged as a plugin, with a hook that denies edits until the author's reference files are read; not a general mod.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/aqua5230/usage/tree/main/claude_pane/usage-dash",
+    "decision": "rejected",
+    "reason": "The side pane of the usage desktop app, which installs it itself via CLAUDE_CODE_PLUGIN_DIRS and supplies its quota CLI. It runs a 1 s redraw, a 15 s poll that spawns ps/sh/tail over the last 256 KB of every live session's transcript, and a 60 s CLI run all session, and rewrites a live file after every tool call.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/aqua5230/usage/tree/main/claude_pane/usage-beginner",
+    "decision": "rejected",
+    "reason": "Part of the usage desktop app, which installs and re-copies it via CLAUDE_CODE_PLUGIN_DIRS and keeps its data in ~/.usage. It sends up to 6,000 characters of every answer to Haiku on the user's quota, and while hints show, a bare digit typed into an empty prompt presses a hint button.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/JohnnyVizz/claude-kit/tree/main/plugins/session-band",
+    "decision": "rejected",
+    "reason": "Once a turn has run, its above-prompt band stops passing the render on, hiding every other band mod (open issue #46, unfixed since October); it has no tests and assumes a 1-hour cache for everyone, which the listed cache-timer gets right.",
+    "date": "2026-12-09"
+  },
+  {
+    "url": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/where-am-i",
+    "decision": "accepted",
+    "reason": "Re-reviewed fc51304..f0e7bbc and moved the pin: still one Haiku call per turn, now dropped when a newer turn starts; Bash shows as its program, never the full command line, in the band and in what Haiku sees; 'waiting on you' clears when you reply; band order works on 2.1.323+. No processes, network or timers. 13/14 tests on 2.1.337 (the one failure checks the pre-2.1.323 band path).",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/agent-radar",
+    "decision": "accepted",
+    "reason": "Re-reviewed fc51304..f0e7bbc and moved the pin: adds a line per background Bash command, ended by an `lsof -Fn` (or Linux /proc) check plus `tail` on Claude Code's own output files every 5 s only while one runs (fixed argv, no shell injection); the 5 s poll does nothing while idle; subagent lines name their model. No network or model calls. 11/13 tests on 2.1.337 (failures check the pre-2.1.323 band path).",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/usage-meter",
+    "decision": "accepted",
+    "reason": "Re-reviewed fc51304..f0e7bbc and moved the pin: only band ordering, which now works on 2.1.323+; same 60 s tick and 90% toast. 12/13 tests on 2.1.337 (the failure checks the pre-2.1.323 band path).",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/snake",
+    "decision": "accepted",
+    "reason": "Re-reviewed fc51304..f0e7bbc and moved the pin (only de60b24 touches it): /snake now toggles, with on/off/stop. 11/11 tests on 2.1.337.",
+    "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/sezaakgun/cc-arcade",
+    "decision": "accepted",
+    "reason": "Re-reviewed 0baff06..f9b21fe and moved the pin: awaits the clock (a Promise since 2.1.295), sizes boards to the band, drops non-finite scores; no new capabilities. plugin.json stays 0.2.0, so copies installed earlier may not refresh.",
+    "date": "2026-12-10"
   }
 ]

@@ -2,6 +2,14 @@
 
 New mods, curation decisions and fixes, newest first. Entries from 2026-10-05 on are written by the [daily run](automation/README.md).
 
+## 2026-12-10
+
+- Added [second-opinion](https://github.com/juanmhidalgo/claude-plugins/tree/master/second-opinion): ask Codex, Gemini, Copilot or another Claude to review a diff, read-only. Read in full, 8/8 tests on Claude Code 2.1.337.
+- Moved six pins to newer reviewed commits that fix current Claude Code: where-am-i, agent-radar and usage-meter (band order on 2.1.323+), cc-arcade (the band on 2.1.295+), snake (`/snake off` means off) and image-view (no redraw on an idle poll, non-PNG pastes). agent-radar now also tracks background shells.
+- Reviewed and passed on 20 more; every reason is in `data/curation-log.json`.
+- The daily index run now refreshes the curated list too (`npm run community`): stars, and a warning on the run for any listed mod whose repo is gone, moved or archived, or whose pin no longer installs.
+- The site no longer redeploys an unchanged `main` after a run that committed nothing, which is where its occasional failures came from.
+
 ## 2026-12-07
 
 - Added five mods, each read in full, tested on Claude Code 2.1.337 and pinned to the reviewed commit: [automode](https://github.com/mralexivy/AutoMode) (#6, after its README fixes), [agent-usage-guard](https://github.com/rbartoli/agent-usage-guard), [hal-session-auto-rename](https://github.com/vinta/hal-9000/tree/main/plugins/hal-session-auto-rename), [readable-layout](https://github.com/GarvitNangru/claude-code-mods/tree/main/mods/readable-layout) and [claudinho](https://github.com/arturogarrido/claudinho/tree/main/packages/plugin).

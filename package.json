@@ -13,6 +13,7 @@
     "check": "node scripts/build-readme.mjs --check && node scripts/build-catalog.mjs --check && npm run test:scripts && npm run types && npm run typecheck && npm run validate && npm run test",
     "test:scripts": "node --test scripts/test/*.test.mjs",
     "scan": "node scripts/scan-mods.mjs",
+    "community": "node scripts/refresh-community.mjs",
     "catalog": "node scripts/build-catalog.mjs"
   },
   "devDependencies": {
