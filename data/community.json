@@ -7,7 +7,7 @@
     "category": "official",
     "emoji": "📄",
     "tagline": "Built-in: loads AGENTS.md files as project instructions, the way CLAUDE.md is loaded",
-    "stars": 158711,
+    "stars": 158713,
     "license": null
   },
   {
@@ -18,7 +18,7 @@
     "category": "official",
     "emoji": "🔍",
     "tagline": "The built-in /diff pane as a mod: uncommitted changes beside the transcript, kept live",
-    "stars": 158711,
+    "stars": 158713,
     "license": null
   },
   {
@@ -29,7 +29,7 @@
     "category": "official",
     "emoji": "🏗️",
     "tagline": "/modernize: assess a legacy codebase, map it, mine its rules, then upgrade it with proof",
-    "stars": 49537,
+    "stars": 49538,
     "license": "Apache-2.0"
   },
   {
@@ -162,7 +162,7 @@
     "category": "safety",
     "emoji": "🚦",
     "tagline": "Asks before Claude edits a file another open chat changed in the last 30 minutes",
-    "stars": 203,
+    "stars": 204,
     "license": "MIT",
     "marketplace": {
       "name": "collision-guard",
@@ -266,7 +266,7 @@
     "category": "cost",
     "emoji": "✂️",
     "tagline": "See how many tokens the Headroom proxy cut from each request, animated above the prompt",
-    "stars": 81807,
+    "stars": 81808,
     "license": "Apache-2.0",
     "marketplace": {
       "name": "headroom-snip",
@@ -317,7 +317,7 @@
     "category": "cost",
     "emoji": "♨️",
     "tagline": "Keeps the 1-hour prompt cache warm on breaks and stops one costly cold send to warn you",
-    "stars": 504,
+    "stars": 505,
     "license": "MIT"
   },
   {
@@ -509,7 +509,7 @@
     "category": "awareness",
     "emoji": "📱",
     "tagline": "/mobile-mirror: a live, clickable phone or emulator screen in a pane, plus automation",
-    "stars": 11243,
+    "stars": 11244,
     "license": "Apache-2.0"
   },
   {
@@ -520,7 +520,7 @@
     "category": "awareness",
     "emoji": "🌐",
     "tagline": "A real browser in a pane that Claude can drive: preview sites and HTML in the terminal",
-    "stars": 5330,
+    "stars": 5331,
     "license": "MIT"
   },
   {
@@ -685,7 +685,7 @@
     "category": "productivity",
     "emoji": "🗒️",
     "tagline": "Mark up Claude's plans and diffs in a review UI and send your annotations back",
-    "stars": 17076,
+    "stars": 17079,
     "license": "Apache-2.0"
   },
   {
@@ -1050,7 +1050,7 @@
     "category": "fun",
     "emoji": "🎨",
     "tagline": "Themes for the transcript: tool rows, reply gutters and spinner words, swapped live",
-    "stars": 368,
+    "stars": 369,
     "license": "MIT"
   },
   {
