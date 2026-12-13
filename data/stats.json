@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "mods": 4188,
   "repos": 2364,
   "withUi": 2891,
-  "licensed": 3000,
+  "licensed": 3001,
   "byCategory": {
     "safety": 432,
     "cost": 661,
@@ -15,5 +15,5 @@
     "integrations": 230,
     "other": 207
   },
-  "newThisWeek": 23
+  "newThisWeek": 8
 }
