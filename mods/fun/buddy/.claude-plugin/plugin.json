@@ -1,6 +1,6 @@
 {
   "name": "buddy",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A tiny ASCII pet that lives above your prompt, reacts to everything Claude does, and levels up as you ship.",
   "author": { "name": "awesome-claude-mods", "url": "https://github.com/Singh-AP/awesome-claude-mods" },
   "homepage": "https://github.com/Singh-AP/awesome-claude-mods/tree/main/mods/fun/buddy",

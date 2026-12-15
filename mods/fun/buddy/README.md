@@ -43,10 +43,12 @@ Requires Claude Code 2.1.287 or later. The band shows in the terminal and the De
 
 | Command | What it does |
 | --- | --- |
-| `/buddy` | Stats card: level, XP bar, lifetime tool calls, turns, commits, green test runs, oopsies |
-| `/buddy name Mochi` | Renames your pet (`/buddy name` alone goes back to the configured name) |
-| `/buddy species robot` | Swaps species: `cat`, `dog`, `blob`, `robot`, `ghost`, `duck` |
-| `/buddy hide` · `/buddy show` | Tucks the pet away, or brings it back |
+| `/pet` | Stats card: level, XP bar, lifetime tool calls, turns, commits, green test runs, oopsies |
+| `/pet name Mochi` | Renames your pet (`/pet name` alone goes back to the configured name) |
+| `/pet species robot` | Swaps species: `cat`, `dog`, `blob`, `robot`, `ghost`, `duck` |
+| `/pet hide` · `/pet show` | Tucks the pet away, or brings it back |
+
+The command was `/buddy` until 1.1.0. Claude Code 2.1.347 ships a `/buddy` of its own, so this mod's command is now `/pet`.
 
 ## Configuration
 

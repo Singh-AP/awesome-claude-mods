@@ -114,13 +114,13 @@ test('the name, species and nap time follow the options', { options: { name: 'Pi
   expect(await ui.find({ type: 'Text', text: /napping/ })).toBeDefined()
 })
 
-test('/buddy renames, re-species, hides and shows the pet', async ($, on) => {
+test('/pet renames, re-species, hides and shows the pet', async ($, on) => {
   const { saved } = world(on)
   await $.session.start(start)
 
-  expect((await $.command.run({ command: 'buddy', args: 'name Mochi', ...TYPED })).text).toBe('Your cat is now called Mochi.')
-  expect((await $.command.run({ command: 'buddy', args: 'species robot', ...TYPED })).text).toBe('Mochi is a robot now.')
-  expect((await $.command.run({ command: 'buddy', args: 'species dragon', ...TYPED })).text).toMatch(/Pick one of/)
+  expect((await $.command.run({ command: 'pet', args: 'name Mochi', ...TYPED })).text).toBe('Your cat is now called Mochi.')
+  expect((await $.command.run({ command: 'pet', args: 'species robot', ...TYPED })).text).toBe('Mochi is a robot now.')
+  expect((await $.command.run({ command: 'pet', args: 'species dragon', ...TYPED })).text).toMatch(/Pick one of/)
   expect(saved.get('name')).toBe('Mochi')
   expect(saved.get('species')).toBe('robot')
 
@@ -128,17 +128,17 @@ test('/buddy renames, re-species, hides and shows the pet', async ($, on) => {
   expect(await ui.find({ type: 'Text', text: 'Mochi' })).toBeDefined()
   expect(await ui.find({ type: 'Text', text: /\[ \^w\^ \]/ })).toBeDefined()
 
-  await $.command.run({ command: 'buddy', args: 'hide', ...TYPED })
+  await $.command.run({ command: 'pet', args: 'hide', ...TYPED })
   expect(await ui.find({ type: 'Text', text: 'drawn by Claude Code' })).toBeDefined()
   expect(saved.get('hidden')).toBe(true)
-  await $.command.run({ command: 'buddy', args: 'show', ...TYPED })
+  await $.command.run({ command: 'pet', args: 'show', ...TYPED })
   expect(await ui.find({ type: 'Text', text: 'Mochi' })).toBeDefined()
 })
 
-test('/buddy shows a stats card with lifetime counts', async ($, on) => {
+test('/pet shows a stats card with lifetime counts', async ($, on) => {
   world(on, { xp: 320, stats: { toolCalls: 300, turns: 4, commits: 0, greenTests: 0, errors: 2 } })
   await $.session.start(start)
-  const card = (await $.command.run({ command: 'buddy', args: '', ...TYPED })).text ?? ''
+  const card = (await $.command.run({ command: 'pet', args: '', ...TYPED })).text ?? ''
   expect(card).toMatch(/Byte the cat · level 4/)
   expect(card).toMatch(/320\/500 XP to level 5/)
   expect(card).toMatch(/300 tool calls · 4 turns · 0 commits/)

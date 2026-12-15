@@ -4,6 +4,7 @@ New mods, curation decisions and fixes, newest first. Entries from 2026-10-05 on
 
 ## 2026-12-15
 
+- buddy 1.1.0: its command is now `/pet`, because Claude Code 2.1.347 ships a `/buddy` of its own (strict validation flagged the clash, and headless or cloud sessions refused the old name).
 - Removed four listed mods: plannotator (its CLI phones home by default, ignoring DO_NOT_TRACK, installs another plugin by itself, and serves plans on 0.0.0.0 without auth over SSH), mobile-mcp (runs whatever `@latest` is on npm each session, with default-on telemetry that includes Claude's description of your goal), md-preview (by default posts edited Markdown to GitHub's API and loads any image URL) and pets (a timer runs all session).
 
 ## 2026-12-10 (later)

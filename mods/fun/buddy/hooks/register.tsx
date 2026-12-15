@@ -127,8 +127,8 @@ export const register: Register = (on, options) => {
 
   on('session.start', async ($, e, next) => {
     await $.command.register({
-      name: 'buddy',
-      description: 'Your pet: stats, or /buddy name <name> · species <kind> · hide · show',
+      name: 'pet',
+      description: 'Your pet: stats, or /pet name <name> · species <kind> · hide · show',
       argumentHint: '[name <name> | species <kind> | hide | show]',
     })
     await loadPet($)
@@ -182,7 +182,7 @@ export const register: Register = (on, options) => {
     return next(e)
   })
 
-  on('command.run', { command: 'buddy' }, async ($, e) => {
+  on('command.run', { command: 'pet' }, async ($, e) => {
     const [verb = '', ...rest] = e.args.trim().split(/\s+/)
     const value = rest.join(' ').trim()
     const current = await read($, pet)
@@ -210,9 +210,9 @@ export const register: Register = (on, options) => {
       const hide = verb === 'hide'
       await $.store.set('hidden', hide)
       await update($, isHidden, () => hide)
-      return { text: hide ? `${current.name} is hiding. /buddy show brings them back.` : `${current.name} is back!` }
+      return { text: hide ? `${current.name} is hiding. /pet show brings them back.` : `${current.name} is back!` }
     }
-    if (verb !== '') return { text: 'Usage: /buddy · /buddy name <name> · /buddy species <kind> · /buddy hide · /buddy show' }
+    if (verb !== '') return { text: 'Usage: /pet · /pet name <name> · /pet species <kind> · /pet hide · /pet show' }
 
     await flush($)
     const now = await read($, pet)
