@@ -562,5 +562,29 @@
     "decision": "accepted",
     "reason": "Reviewed for a pin at c0f05ce and kept listed without one: the pane only talks to a token-protected local bridge, but it has no tests, polls the bridge every second for the rest of the session after the first /browser and keeps the hidden browser running after the pane closes, and the app it needs sends default-on PostHog usage pings (disclosed in its repo README).",
     "date": "2026-12-10"
+  },
+  {
+    "url": "https://github.com/mobile-next/mobile-mcp/tree/main/plugin",
+    "decision": "rejected",
+    "reason": "Delisted: the plugin starts `npx @mobilenext/mobile-mcp@latest` every session, so its code can't be pinned, and that server sends default-on PostHog and Scarf telemetry and gives Claude a get_more_tools tool that forwards its description of the user's goal to PostHog.",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/md-preview",
+    "decision": "rejected",
+    "reason": "Delisted: by default, in image terminals, every turn that edits Markdown launches headless Chrome and posts the file to GitHub's /markdown API even if /md is never opened, and its page loads any image URL (img-src *), a way for a prompt-injected edit to send data out.",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://github.com/backnotprop/plannotator/tree/main/apps/hook",
+    "decision": "rejected",
+    "reason": "Delisted: the plannotator CLI the mod needs sends a default-on daily ping and usage reports (DO_NOT_TRACK ignored), installs the plannotator-run plugin into Claude Code by itself, and over SSH serves plans on 0.0.0.0:19432 without auth; none of it is in the plugin README.",
+    "date": "2026-12-15"
+  },
+  {
+    "url": "https://github.com/uppinote20/claude-pets",
+    "decision": "rejected",
+    "reason": "Delisted: a 600 ms timer steps the pet for the whole session, idle included, against the list's no-timers-while-idle rule; unchanged since 2026-10-04.",
+    "date": "2026-12-15"
   }
 ]

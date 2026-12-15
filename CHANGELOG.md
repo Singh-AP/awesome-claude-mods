@@ -2,12 +2,16 @@
 
 New mods, curation decisions and fixes, newest first. Entries from 2026-10-05 on are written by the [daily run](automation/README.md).
 
+## 2026-12-15
+
+- Removed four listed mods: plannotator (its CLI phones home by default, ignoring DO_NOT_TRACK, installs another plugin by itself, and serves plans on 0.0.0.0 without auth over SSH), mobile-mcp (runs whatever `@latest` is on npm each session, with default-on telemetry that includes Claude's description of your goal), md-preview (by default posts edited Markdown to GitHub's API and loads any image URL) and pets (a timer runs all session).
+
 ## 2026-12-10 (later)
 
 - Four more listed mods are now installable from here, each read in full and tested on Claude Code 2.1.337: reflect-mod, filetree, remctl and mission-control.
 - Moved eight more pins to reviewed newer releases: prismantis (v0.52.1), flightdeck (more credential masking), readable-layout (0.3), guardrails (0.2), reread-guard (0.2), hal-session-auto-rename, cuelume and headroom-snip.
 - Kept mixture-of-models at 0.9.0: newer versions send their own "continue" prompts and change subagent models even with no gateway set.
-- Reviewed eight more listed mods for a pin and kept them listed without one: cache-tax, merge-gate, md-preview, crit-tui, claude-council, plannotator, mobile-mcp and terminal-browser; the reasons are in `data/curation-log.json`. cache-tax's, merge-gate's and crit-tui's taglines now say what they do.
+- Reviewed eight more listed mods for a pin: cache-tax, merge-gate, crit-tui, claude-council and terminal-browser stay listed without one, and plannotator, mobile-mcp and md-preview were removed (2026-12-15); the reasons are in `data/curation-log.json`. cache-tax's, merge-gate's and crit-tui's taglines now say what they do.
 - The site retries a deploy once when GitHub can't yet see the artifact it just uploaded.
 
 ## 2026-12-10
