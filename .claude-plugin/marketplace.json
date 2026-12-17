@@ -694,6 +694,21 @@
       "homepage": "https://github.com/alinaqi/mixture-of-models-claude-mod"
     },
     {
+      "name": "filetree",
+      "source": {
+        "source": "github",
+        "repo": "data-goblin/claude-code-filetree",
+        "sha": "09a1d38e3f2afe4f1f8675ae209e7508d17fc71b"
+      },
+      "description": "An IDE-style file tree pane that lights up where Claude is reading and editing",
+      "category": "awareness",
+      "author": {
+        "name": "data-goblin",
+        "url": "https://github.com/data-goblin"
+      },
+      "homepage": "https://github.com/data-goblin/claude-code-filetree"
+    },
+    {
       "name": "agent-radar",
       "source": {
         "source": "git-subdir",
@@ -724,21 +739,6 @@
         "url": "https://github.com/hamzafer"
       },
       "homepage": "https://github.com/hamzafer/claude-code-mods/tree/main/mods/mission-control"
-    },
-    {
-      "name": "filetree",
-      "source": {
-        "source": "github",
-        "repo": "data-goblin/claude-code-filetree",
-        "sha": "09a1d38e3f2afe4f1f8675ae209e7508d17fc71b"
-      },
-      "description": "An IDE-style file tree pane that lights up where Claude is reading and editing",
-      "category": "awareness",
-      "author": {
-        "name": "data-goblin",
-        "url": "https://github.com/data-goblin"
-      },
-      "homepage": "https://github.com/data-goblin/claude-code-filetree"
     },
     {
       "name": "flightdeck",
