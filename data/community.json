@@ -7,7 +7,7 @@
     "category": "official",
     "emoji": "📄",
     "tagline": "Built-in: loads AGENTS.md files as project instructions, the way CLAUDE.md is loaded",
-    "stars": 159568,
+    "stars": 159690,
     "license": null
   },
   {
@@ -18,7 +18,7 @@
     "category": "official",
     "emoji": "🔍",
     "tagline": "The built-in /diff pane as a mod: uncommitted changes beside the transcript, kept live",
-    "stars": 159568,
+    "stars": 159690,
     "license": null
   },
   {
@@ -29,7 +29,7 @@
     "category": "official",
     "emoji": "🏗️",
     "tagline": "/modernize: assess a legacy codebase, map it, mine its rules, then upgrade it with proof",
-    "stars": 50142,
+    "stars": 50211,
     "license": "Apache-2.0"
   },
   {
@@ -60,7 +60,7 @@
     "category": "official",
     "emoji": "💥",
     "tagline": "Holds risky shell commands and shows what they'd change, with Proceed and Cancel buttons",
-    "stars": 1746,
+    "stars": 1755,
     "license": "Apache-2.0",
     "marketplace": {
       "name": "blast-radius",
@@ -80,7 +80,7 @@
     "category": "official",
     "emoji": "🎞️",
     "tagline": "Step through the file edits Claude made last turn, one diff at a time, in a pane",
-    "stars": 1746,
+    "stars": 1755,
     "license": "Apache-2.0",
     "marketplace": {
       "name": "replay-theater",
@@ -100,7 +100,7 @@
     "category": "official",
     "emoji": "🌦️",
     "tagline": "A weather forecast for your context window above the prompt, with a chart of recent turns",
-    "stars": 1746,
+    "stars": 1755,
     "license": "Apache-2.0",
     "marketplace": {
       "name": "token-weather",
@@ -120,7 +120,7 @@
     "category": "safety",
     "emoji": "🚪",
     "tagline": "Holds `gh pr merge` until CI is green and Codex reviewed the PR; refuses `codex exec`",
-    "stars": 565,
+    "stars": 566,
     "license": "MIT"
   },
   {
@@ -162,7 +162,7 @@
     "category": "safety",
     "emoji": "🚦",
     "tagline": "Asks before Claude edits a file another open chat changed in the last 30 minutes",
-    "stars": 225,
+    "stars": 226,
     "license": "MIT",
     "marketplace": {
       "name": "collision-guard",
@@ -266,7 +266,7 @@
     "category": "cost",
     "emoji": "✂️",
     "tagline": "See how many tokens the Headroom proxy cut from each request, animated above the prompt",
-    "stars": 82257,
+    "stars": 82303,
     "license": "Apache-2.0",
     "marketplace": {
       "name": "headroom-snip",
@@ -286,7 +286,7 @@
     "category": "cost",
     "emoji": "🪙",
     "tagline": "Finds the ghost tokens eating your context window, with a usage band above the prompt",
-    "stars": 3362,
+    "stars": 3364,
     "license": "NOASSERTION"
   },
   {
@@ -297,7 +297,7 @@
     "category": "cost",
     "emoji": "📊",
     "tagline": "Your plan's 5-hour and 7-day limits as small bars above the prompt, with reset countdowns",
-    "stars": 565,
+    "stars": 566,
     "license": "MIT",
     "marketplace": {
       "name": "usage-meter",
@@ -317,7 +317,7 @@
     "category": "cost",
     "emoji": "♨️",
     "tagline": "Keeps the 1-hour prompt cache warm on breaks and asks before a costly cold send",
-    "stars": 526,
+    "stars": 527,
     "license": "MIT"
   },
   {
@@ -328,7 +328,7 @@
     "category": "cost",
     "emoji": "🎚️",
     "tagline": "Picks model and effort per prompt, adds a review for risky diffs, and guards long sessions",
-    "stars": 203,
+    "stars": 202,
     "license": "MIT",
     "marketplace": {
       "name": "automode",
@@ -509,7 +509,7 @@
     "category": "awareness",
     "emoji": "🌐",
     "tagline": "A real browser in a pane that Claude can drive: preview sites and HTML in the terminal",
-    "stars": 5438,
+    "stars": 5443,
     "license": "MIT"
   },
   {
@@ -520,7 +520,7 @@
     "category": "awareness",
     "emoji": "🌳",
     "tagline": "An IDE-style file tree pane that lights up where Claude is reading and editing",
-    "stars": 565,
+    "stars": 567,
     "license": "MIT",
     "marketplace": {
       "name": "filetree",
@@ -539,7 +539,7 @@
     "category": "awareness",
     "emoji": "🕵️",
     "tagline": "A live line per running subagent or background shell above the prompt, with its model",
-    "stars": 565,
+    "stars": 566,
     "license": "MIT",
     "marketplace": {
       "name": "agent-radar",
@@ -559,7 +559,7 @@
     "category": "awareness",
     "emoji": "🛰️",
     "tagline": "/mission: a live map of the main agent, subagents and tool calls, plus the files touched",
-    "stars": 565,
+    "stars": 566,
     "license": "MIT",
     "marketplace": {
       "name": "mission-control",
@@ -579,7 +579,7 @@
     "category": "awareness",
     "emoji": "✈️",
     "tagline": "A live pane of context, cost, every permission check, and your subagents as cards or lanes",
-    "stars": 411,
+    "stars": 412,
     "license": "MIT",
     "marketplace": {
       "name": "flightdeck",
@@ -680,7 +680,7 @@
     "category": "productivity",
     "emoji": "🧠",
     "tagline": "Obsidian-vault memory for Claude whose session context survives compaction",
-    "stars": 5609,
+    "stars": 5613,
     "license": "MIT"
   },
   {
@@ -691,7 +691,7 @@
     "category": "productivity",
     "emoji": "🔬",
     "tagline": "Structural diffs of any git range in a pane; select lines to hand to Claude (needs diffr)",
-    "stars": 3667,
+    "stars": 3693,
     "license": "MIT",
     "marketplace": {
       "name": "diffr",
@@ -711,7 +711,7 @@
     "category": "productivity",
     "emoji": "🪞",
     "tagline": "Spots corrections in your prompts and saves them to CLAUDE.md with one press",
-    "stars": 2040,
+    "stars": 2042,
     "license": "MIT",
     "marketplace": {
       "name": "reflect-mod",
@@ -731,7 +731,7 @@
     "category": "productivity",
     "emoji": "💬",
     "tagline": "Comment on the chat, your diff or a file in a pane; Claude replies in threads (needs crit)",
-    "stars": 1423,
+    "stars": 1426,
     "license": "MIT"
   },
   {
@@ -742,7 +742,7 @@
     "category": "productivity",
     "emoji": "👥",
     "tagline": "Ask Gemini, GPT, Grok and other models the same question; answers stream into a pane",
-    "stars": 995,
+    "stars": 998,
     "license": "MIT"
   },
   {
@@ -753,7 +753,7 @@
     "category": "productivity",
     "emoji": "✅",
     "tagline": "Today's Apple Reminders above the prompt in your lists' colors, via RemCTL",
-    "stars": 725,
+    "stars": 727,
     "license": "MIT",
     "marketplace": {
       "name": "remctl",
@@ -773,7 +773,7 @@
     "category": "productivity",
     "emoji": "🌈",
     "tagline": "Replies in color: themed tables, highlighted code, mermaid charts and one-click copy",
-    "stars": 571,
+    "stars": 574,
     "license": "MIT",
     "marketplace": {
       "name": "prismantis",
@@ -793,7 +793,7 @@
     "category": "productivity",
     "emoji": "📍",
     "tagline": "A live recap above the prompt: the goal, what Claude is doing, what waits on you, next",
-    "stars": 565,
+    "stars": 566,
     "license": "MIT",
     "marketplace": {
       "name": "where-am-i",
@@ -968,7 +968,7 @@
     "category": "notifications",
     "emoji": "🎐",
     "tagline": "Pleasant sounds when a long turn ends or a permission prompt waits, in four themes",
-    "stars": 2137,
+    "stars": 2139,
     "license": "MIT",
     "marketplace": {
       "name": "cuelume",
@@ -1032,7 +1032,7 @@
     "category": "fun",
     "emoji": "🐍",
     "tagline": "Snake in a pane while Claude works, paused the moment it's done",
-    "stars": 565,
+    "stars": 566,
     "license": "MIT",
     "marketplace": {
       "name": "snake",
@@ -1052,7 +1052,7 @@
     "category": "fun",
     "emoji": "🎨",
     "tagline": "Themes for the transcript: tool rows, reply gutters and spinner words, swapped live",
-    "stars": 382,
+    "stars": 383,
     "license": "MIT"
   },
   {
