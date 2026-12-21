@@ -1,19 +1,19 @@
 {
-  "updated": "2026-12-20",
-  "mods": 4250,
-  "repos": 2399,
-  "withUi": 2921,
-  "licensed": 3044,
+  "updated": "2026-12-21",
+  "mods": 4243,
+  "repos": 2400,
+  "withUi": 2913,
+  "licensed": 3042,
   "byCategory": {
-    "safety": 444,
-    "cost": 668,
-    "awareness": 1179,
-    "productivity": 912,
+    "safety": 443,
+    "cost": 670,
+    "awareness": 1174,
+    "productivity": 910,
     "notifications": 90,
     "fun": 259,
     "ui": 251,
-    "integrations": 236,
+    "integrations": 235,
     "other": 211
   },
-  "newThisWeek": 95
+  "newThisWeek": 85
 }
