@@ -993,22 +993,6 @@
       "homepage": "https://github.com/sezaakgun/cc-arcade"
     },
     {
-      "name": "claudinho",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/arturogarrido/claudinho.git",
-        "path": "packages/plugin",
-        "sha": "dfe08ccce1295390955bdff78c6c1a39ed790288"
-      },
-      "description": "Your team's live score or next kickoff above the prompt, a toast per goal (needs its CLI)",
-      "category": "fun",
-      "author": {
-        "name": "arturogarrido",
-        "url": "https://github.com/arturogarrido"
-      },
-      "homepage": "https://github.com/arturogarrido/claudinho/tree/main/packages/plugin"
-    },
-    {
       "name": "boss-fight",
       "source": {
         "source": "git-subdir",
@@ -1023,6 +1007,22 @@
         "url": "https://github.com/OneWave-AI"
       },
       "homepage": "https://github.com/OneWave-AI/claude-code-mods/tree/main/boss-fight"
+    },
+    {
+      "name": "claudinho",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/arturogarrido/claudinho.git",
+        "path": "packages/plugin",
+        "sha": "dfe08ccce1295390955bdff78c6c1a39ed790288"
+      },
+      "description": "Your team's live score or next kickoff above the prompt, a toast per goal (needs its CLI)",
+      "category": "fun",
+      "author": {
+        "name": "arturogarrido",
+        "url": "https://github.com/arturogarrido"
+      },
+      "homepage": "https://github.com/arturogarrido/claudinho/tree/main/packages/plugin"
     },
     {
       "name": "usage-pet",
