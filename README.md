@@ -11,7 +11,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Mods](https://img.shields.io/badge/curated%20mods-105-D97757)](#-browse-all-mods)
-[![Index](https://img.shields.io/badge/indexed-4,220-8A63D2)](#-the-full-index)
+[![Index](https://img.shields.io/badge/indexed-4,222-8A63D2)](#-the-full-index)
 [![Tests](https://img.shields.io/badge/tests-819%20passing-2ea44f)](#-quality-bar)
 [![CI](https://github.com/Singh-AP/awesome-claude-mods/actions/workflows/ci.yml/badge.svg)](https://github.com/Singh-AP/awesome-claude-mods/actions/workflows/ci.yml)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-%E2%89%A5%202.1.287-D97757)](https://code.claude.com/docs/en/plugins/mods/overview)
@@ -141,7 +141,7 @@ Mods without a byline are built and tested in this repo. Community mods are cred
 *   [🧯 injection-guard](mods/safety/injection-guard/) - Prompt injection, defused: hidden Unicode stripped and shown, planted instructions flagged
 *   [📦 slopsquat-guard](mods/safety/slopsquat-guard/) - Stops hallucinated & typosquatted packages: every install is checked against its registry
 *   [💡 command-explainer](mods/safety/command-explainer/) - Know what you're approving: a plain-English line and risk level right at the permission prompt
-*   [🚪 merge-gate](https://github.com/hamzafer/claude-code-mods/tree/main/mods/merge-gate) - Holds `gh pr merge` until CI is green and Codex reviewed the PR; refuses `codex exec` <sub>by [hamzafer](https://github.com/hamzafer) · ★ 573</sub>
+*   [🚪 merge-gate](https://github.com/hamzafer/claude-code-mods/tree/main/mods/merge-gate) - Holds `gh pr merge` until CI is green and Codex reviewed the PR; refuses `codex exec` <sub>by [hamzafer](https://github.com/hamzafer) · ★ 574</sub>
 *   [🫥 secrets-veil](https://github.com/yonatangross/orchestkit/tree/main/mods/secrets-veil) - Masks API keys and high-entropy tokens in tool results before the model reads them <sub>by [yonatangross](https://github.com/yonatangross) · ★ 327 · 📦 installable here</sub>
 *   [🪪 pii-guard](https://github.com/danyuchn/pii-guard/tree/main/examples/claude-code-mod) - Strips personal data before the model sees it and restores it on writes (local service) <sub>by [danyuchn](https://github.com/danyuchn) · ★ 273</sub>
 *   [🚦 collision-guard](https://github.com/nateherkai/claude-code-mods/tree/main/collision-guard) - Asks before Claude edits a file another open chat changed in the last 30 minutes <sub>by [nateherkai](https://github.com/nateherkai) · ★ 232 · 📦 installable here</sub>
@@ -159,9 +159,9 @@ Mods without a byline are built and tested in this repo. Community mods are cred
 *   [💸 cost-meter](mods/cost/cost-meter/) - Live spend, context % and rate limits in your status line, plus what every turn cost
 *   [✂️ headroom-snip](https://github.com/headroomlabs-ai/headroom/tree/main/plugins/headroom-snip) - See how many tokens the Headroom proxy cut from each request, animated above the prompt <sub>by [headroomlabs-ai](https://github.com/headroomlabs-ai) · ★ 83k · 📦 installable here</sub>
 *   [🪙 token-optimizer](https://github.com/alexgreensh/token-optimizer) - Finds the ghost tokens eating your context window, with a usage band above the prompt <sub>by [alexgreensh](https://github.com/alexgreensh) · ★ 3.4k</sub>
-*   [📊 usage-meter](https://github.com/hamzafer/claude-code-mods/tree/main/mods/usage-meter) - Your plan's 5-hour and 7-day limits as small bars above the prompt, with reset countdowns <sub>by [hamzafer](https://github.com/hamzafer) · ★ 573 · 📦 installable here</sub>
+*   [📊 usage-meter](https://github.com/hamzafer/claude-code-mods/tree/main/mods/usage-meter) - Your plan's 5-hour and 7-day limits as small bars above the prompt, with reset countdowns <sub>by [hamzafer](https://github.com/hamzafer) · ★ 574 · 📦 installable here</sub>
 *   [♨️ cache-tax](https://github.com/karanb192/cache-tax) - Keeps the 1-hour prompt cache warm on breaks and asks before a costly cold send <sub>by [karanb192](https://github.com/karanb192) · ★ 533</sub>
-*   [🎚️ automode](https://github.com/mralexivy/AutoMode) - Picks model and effort per prompt, adds a review for risky diffs, and guards long sessions <sub>by [mralexivy](https://github.com/mralexivy) · ★ 157 · 📦 installable here</sub>
+*   [🎚️ automode](https://github.com/mralexivy/AutoMode) - Picks model and effort per prompt, adds a review for risky diffs, and guards long sessions <sub>by [mralexivy](https://github.com/mralexivy) · ★ 156 · 📦 installable here</sub>
 *   [🌾 winnow](https://github.com/GhalebDweikat/winnow) - A small model trims irrelevant parts of large tool results before they enter context <sub>by [GhalebDweikat](https://github.com/GhalebDweikat) · ★ 117</sub>
 *   [🛡️ agent-usage-guard](https://github.com/rbartoli/agent-usage-guard) - Holds subagent fan-out, heavy-context prompts and retry loops before they burn your limits <sub>by [rbartoli](https://github.com/rbartoli) · ★ 102 · 📦 installable here</sub>
 *   [🔥 burn-meter](https://github.com/OneWave-AI/claude-code-mods/tree/main/burn-meter) - A live cost odometer above the prompt, with a burning fuse and threshold alerts <sub>by [OneWave-AI](https://github.com/OneWave-AI) · 📦 installable here</sub>
@@ -182,11 +182,11 @@ Mods without a byline are built and tested in this repo. Community mods are cred
 *   [⎇ git-pulse](mods/awareness/git-pulse/) - Branch, ahead/behind and dirty files in the status line; a heads-up when Claude commits
 *   [🧪 test-pulse](mods/awareness/test-pulse/) - Your test suite's heartbeat: pass/fail in the status line, a toast when it flips, flakes spotted
 *   [🌐 terminal-browser](https://github.com/zenbu-labs/terminal-browser/tree/main/claude-code-plugin) - A real browser in a pane that Claude can drive: preview sites and HTML in the terminal <sub>by [zenbu-labs](https://github.com/zenbu-labs) · ★ 5.5k</sub>
-*   [🌳 filetree](https://github.com/data-goblin/claude-code-filetree) - An IDE-style file tree pane that lights up where Claude is reading and editing <sub>by [data-goblin](https://github.com/data-goblin) · ★ 583 · 📦 installable here</sub>
-*   [🕵️ agent-radar](https://github.com/hamzafer/claude-code-mods/tree/main/mods/agent-radar) - A live line per running subagent or background shell above the prompt, with its model <sub>by [hamzafer](https://github.com/hamzafer) · ★ 573 · 📦 installable here</sub>
-*   [🛰️ mission-control](https://github.com/hamzafer/claude-code-mods/tree/main/mods/mission-control) - /mission: a live map of the main agent, subagents and tool calls, plus the files touched <sub>by [hamzafer](https://github.com/hamzafer) · ★ 573 · 📦 installable here</sub>
+*   [🌳 filetree](https://github.com/data-goblin/claude-code-filetree) - An IDE-style file tree pane that lights up where Claude is reading and editing <sub>by [data-goblin](https://github.com/data-goblin) · ★ 582 · 📦 installable here</sub>
+*   [🕵️ agent-radar](https://github.com/hamzafer/claude-code-mods/tree/main/mods/agent-radar) - A live line per running subagent or background shell above the prompt, with its model <sub>by [hamzafer](https://github.com/hamzafer) · ★ 574 · 📦 installable here</sub>
+*   [🛰️ mission-control](https://github.com/hamzafer/claude-code-mods/tree/main/mods/mission-control) - /mission: a live map of the main agent, subagents and tool calls, plus the files touched <sub>by [hamzafer](https://github.com/hamzafer) · ★ 574 · 📦 installable here</sub>
 *   [✈️ flightdeck](https://github.com/scasella/claude-flightdeck) - A live pane of context, cost, every permission check, and your subagents as cards or lanes <sub>by [scasella](https://github.com/scasella) · ★ 428 · 📦 installable here</sub>
-*   [🖼️ image-view](https://github.com/jarrodwatts/claude-image-view) - Thumbnails of the images you paste, above the prompt, instead of bare [Image #1] tags <sub>by [jarrodwatts](https://github.com/jarrodwatts) · ★ 310 · 📦 installable here</sub>
+*   [🖼️ image-view](https://github.com/jarrodwatts/claude-image-view) - Thumbnails of the images you paste, above the prompt, instead of bare [Image #1] tags <sub>by [jarrodwatts](https://github.com/jarrodwatts) · ★ 309 · 📦 installable here</sub>
 *   [🛤️ prompt-rail](https://github.com/oikon48/prompt-rail/tree/main/plugins/prompt-rail) - A rail of your session's prompts beside the transcript; hover to read one, click to jump <sub>by [oikon48](https://github.com/oikon48) · ★ 85</sub>
 *   [🎛️ leitstand](https://github.com/dominikmartn/leitstand) - A control room above the prompt: background agents and shells, disk space and context <sub>by [dominikmartn](https://github.com/dominikmartn)</sub>
 *   [👀 whats-agent-doing](https://github.com/tzafrir/whats-agent-doing) - A box above the prompt that says what Claude is doing now, and expands to what it did <sub>by [tzafrir](https://github.com/tzafrir) · 📦 installable here</sub>
@@ -206,9 +206,9 @@ Mods without a byline are built and tested in this repo. Community mods are cred
 *   [🪞 reflect-mod](https://github.com/BayramAnnakov/claude-reflect/tree/main/mod) - Spots corrections in your prompts and saves them to CLAUDE.md with one press <sub>by [BayramAnnakov](https://github.com/BayramAnnakov) · ★ 2k · 📦 installable here</sub>
 *   [💬 crit-tui](https://github.com/tomasz-tomczyk/crit/tree/main/integrations/claude-code-tui) - Comment on the chat, your diff or a file in a pane; Claude replies in threads (needs crit) <sub>by [tomasz-tomczyk](https://github.com/tomasz-tomczyk) · ★ 1.5k</sub>
 *   [👥 claude-council](https://github.com/hex/claude-council) - Ask Gemini, GPT, Grok and other models the same question; answers stream into a pane <sub>by [hex](https://github.com/hex) · ★ 1k</sub>
-*   [✅ remctl](https://github.com/viticci/remctl/tree/main/plugins/claude-code) - Today's Apple Reminders above the prompt in your lists' colors, via RemCTL <sub>by [viticci](https://github.com/viticci) · ★ 748 · 📦 installable here</sub>
+*   [✅ remctl](https://github.com/viticci/remctl/tree/main/plugins/claude-code) - Today's Apple Reminders above the prompt in your lists' colors, via RemCTL <sub>by [viticci](https://github.com/viticci) · ★ 751 · 📦 installable here</sub>
 *   [🌈 prismantis](https://github.com/NahumLitvin/prismantis/tree/main/plugin) - Replies in color: themed tables, highlighted code, mermaid charts and one-click copy <sub>by [NahumLitvin](https://github.com/NahumLitvin) · ★ 589 · 📦 installable here</sub>
-*   [📍 where-am-i](https://github.com/hamzafer/claude-code-mods/tree/main/mods/where-am-i) - A live recap above the prompt: the goal, what Claude is doing, what waits on you, next <sub>by [hamzafer](https://github.com/hamzafer) · ★ 573 · 📦 installable here</sub>
+*   [📍 where-am-i](https://github.com/hamzafer/claude-code-mods/tree/main/mods/where-am-i) - A live recap above the prompt: the goal, what Claude is doing, what waits on you, next <sub>by [hamzafer](https://github.com/hamzafer) · ★ 574 · 📦 installable here</sub>
 *   [🔴 hal-grammar-check](https://github.com/vinta/hal-9000/tree/main/plugins/hal-grammar-check) - Grammar-checks your prompt as you type, above the prompt, with Haiku or a local Ollama <sub>by [vinta](https://github.com/vinta) · ★ 145</sub>
 *   [🏷️ hal-session-auto-rename](https://github.com/vinta/hal-9000/tree/main/plugins/hal-session-auto-rename) - Sessions name themselves via Haiku or Ollama, and get renamed as the conversation moves on <sub>by [vinta](https://github.com/vinta) · ★ 145 · 📦 installable here</sub>
 *   [🔮 think-first](https://github.com/petekp/claude-code-setup/tree/main/mods/think-first) - Asks what you expect before a long task, then shows how your prediction held up <sub>by [petekp](https://github.com/petekp) · ★ 50</sub>
@@ -244,8 +244,8 @@ Mods without a byline are built and tested in this repo. Community mods are cred
 *   [🐱 buddy](mods/fun/buddy/) - A tiny ASCII pet above your prompt that reacts to everything Claude does and levels up
 *   [🎁 wrapped](mods/fun/wrapped/) - Spotify Wrapped for your Claude Code life: stats, streaks, persona and a share card
 *   [🏴‍☠️ spinner-packs](mods/fun/spinner-packs/) - "Charting a course…" instead of "Sautéing…": ten themed spinner-word packs, past tense included
-*   [🐍 snake](https://github.com/hamzafer/claude-code-mods/tree/main/mods/snake) - Snake in a pane while Claude works, paused the moment it's done <sub>by [hamzafer](https://github.com/hamzafer) · ★ 573 · 📦 installable here</sub>
-*   [🎨 skins](https://github.com/hellosverre/claude-skins) - Themes for the transcript: tool rows, reply gutters and spinner words, swapped live <sub>by [hellosverre](https://github.com/hellosverre) · ★ 384</sub>
+*   [🐍 snake](https://github.com/hamzafer/claude-code-mods/tree/main/mods/snake) - Snake in a pane while Claude works, paused the moment it's done <sub>by [hamzafer](https://github.com/hamzafer) · ★ 574 · 📦 installable here</sub>
+*   [🎨 skins](https://github.com/hellosverre/claude-skins) - Themes for the transcript: tool rows, reply gutters and spinner words, swapped live <sub>by [hellosverre](https://github.com/hellosverre) · ★ 385</sub>
 *   [🔫 intermission](https://github.com/jarrodwatts/intermission) - Doom deathmatch in a pane while Claude works; you're handed back the moment it's done <sub>by [jarrodwatts](https://github.com/jarrodwatts) · ★ 141</sub>
 *   [🧘 mindful-claude](https://github.com/halluton/Mindful-Claude) - Guided breathing exercises above the prompt while Claude works; gone when it answers <sub>by [halluton](https://github.com/halluton) · ★ 111</sub>
 *   [🕹️ cc-arcade](https://github.com/sezaakgun/cc-arcade) - Snake, Tetris, 2048, Minesweeper, Pong and more above the prompt, plus a pet that grows <sub>by [sezaakgun](https://github.com/sezaakgun) · ★ 50 · 📦 installable here</sub>
@@ -267,8 +267,8 @@ Mods without a byline are built and tested in this repo. Community mods are cred
 
 *Sample and built-in mods published by the Claude Code team. Great to learn from.*
 
-*   [📄 agents-md](https://github.com/anthropics/claude-code/tree/main/mods/agents-md) - Built-in: loads AGENTS.md files as project instructions, the way CLAUDE.md is loaded <sub>by [anthropics](https://github.com/anthropics) · ★ 160k</sub>
-*   [🔍 diff](https://github.com/anthropics/claude-code/tree/main/mods/diff) - The built-in /diff pane as a mod: uncommitted changes beside the transcript, kept live <sub>by [anthropics](https://github.com/anthropics) · ★ 160k</sub>
+*   [📄 agents-md](https://github.com/anthropics/claude-code/tree/main/mods/agents-md) - Built-in: loads AGENTS.md files as project instructions, the way CLAUDE.md is loaded <sub>by [anthropics](https://github.com/anthropics) · ★ 161k</sub>
+*   [🔍 diff](https://github.com/anthropics/claude-code/tree/main/mods/diff) - The built-in /diff pane as a mod: uncommitted changes beside the transcript, kept live <sub>by [anthropics](https://github.com/anthropics) · ★ 161k</sub>
 *   [🏗️ code-modernization](https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-modernization) - /modernize: assess a legacy codebase, map it, mine its rules, then upgrade it with proof <sub>by [anthropics](https://github.com/anthropics) · ★ 51k</sub>
 *   [⏭️ next-steps](https://github.com/anthropics/claude-plugins-community/tree/main/next-steps) - Suggests three next prompts above the input after each turn; press 1, 2 or 3 to draft one <sub>by [anthropics](https://github.com/anthropics) · ★ 5k · 📦 installable here</sub>
 *   [💥 blast-radius](https://github.com/anthropics/claude-code-playground/tree/main/claude-code/mods/blast-radius) - Holds risky shell commands and shows what they'd change, with Proceed and Cancel buttons <sub>by [anthropics](https://github.com/anthropics) · ★ 1.8k · 📦 installable here</sub>
@@ -277,7 +277,7 @@ Mods without a byline are built and tested in this repo. Community mods are cred
 
 ## 🌍 The full index
 
-Want everything? A GitHub Action scans GitHub every day for public mods, checks each one's `hooks.json`, and drops copies and test fixtures. It currently lists **4,220 mods across 2,384 repos**, sorted by stars and grouped by category. Last refreshed 2026-12-25.
+Want everything? A GitHub Action scans GitHub every day for public mods, checks each one's `hooks.json`, and drops copies and test fixtures. It currently lists **4,222 mods across 2,387 repos**, sorted by stars and grouped by category. Last refreshed 2026-12-26.
 
 **[Browse the full index →](catalog/README.md)**
 
